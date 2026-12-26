@@ -1,0 +1,5 @@
+# Visit My Farm P1 content pack. DRAFT: not for indexing.
+# Every page also carries <meta name="robots" content="noindex">.
+# Relax these rules only at the recorded go-live, after Prakash's sign-off.
+User-agent: *
+Disallow: /

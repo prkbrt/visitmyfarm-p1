@@ -1,0 +1,36 @@
+:root{
+  --green:#2f6b3f; --green-deep:#234f30; --green-soft:#e7efe6;
+  --terracotta:#c4643a; --terracotta-soft:#f6e7df;
+  --ink:#23251f; --muted:#5d6358; --line:#ded8c9;
+  --paper:#fbf8f1; --card:#ffffff;
+  --radius-sm:6px; --radius:12px; --maxw:860px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:Inter,system-ui,sans-serif;line-height:1.6;font-size:17px}
+.wrap{max-width:var(--maxw);margin:0 auto;padding:0 20px}
+a{color:var(--green)}
+code{background:var(--green-soft);padding:1px 5px;border-radius:4px;font-size:.9em}
+
+header.site{background:var(--green);padding:16px 0}
+header.site .brand{color:#fff;font-family:Fraunces,Georgia,serif;font-weight:600;font-size:1.25rem;text-decoration:none}
+header.site .brand:hover{text-decoration:underline}
+
+main.body{padding:28px 20px 10px}
+.body :first-child{margin-top:0}
+.body h1{font-family:Fraunces,Georgia,serif;font-weight:600;line-height:1.2;color:var(--green-deep);font-size:1.9rem;margin:0 0 10px}
+.body h2{font-family:Fraunces,Georgia,serif;font-weight:600;line-height:1.2;color:var(--green-deep);font-size:1.3rem;margin:30px 0 10px}
+.body h3{font-family:Fraunces,Georgia,serif;font-weight:600;line-height:1.2;color:var(--terracotta);font-size:1.08rem;margin:20px 0 6px}
+.body p{margin:12px 0}
+.body table{width:100%;border-collapse:collapse;font-size:.9rem;margin:16px 0;display:block;overflow-x:auto}
+.body th,.body td{border:1px solid var(--line);padding:7px 9px;text-align:left;vertical-align:top;min-width:92px}
+.body th{background:var(--green-soft);color:var(--green-deep);font-weight:600}
+.body ul,.body ol{padding-left:22px}
+.body li{margin:4px 0}
+.body blockquote{background:#faf0d6;border:1px solid #e6d19a;border-left:4px solid #9a6b12;color:#5c440f;margin:0 0 22px;padding:12px 16px;border-radius:var(--radius-sm)}
+.body blockquote p{margin:0}
+
+footer.site{border-top:1px solid var(--line);margin-top:40px;padding:24px 0 60px;color:var(--muted);font-size:.9rem}
+footer.site p{margin:0}
+
+@media (max-width:640px){ body{font-size:16px} .body h1{font-size:1.6rem} }

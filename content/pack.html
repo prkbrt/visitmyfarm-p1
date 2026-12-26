@@ -1,0 +1,1884 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<title>Visit My Farm: P1 Content Pack (17 Launch Pages)</title>
+<meta name="claude:search" content="Full draft content pack for Visit My Farm, an Australian farm-visit and farm-stay marketplace. Holds all 17 Phase 1 launch pages (an all-regions hub, six state hubs, the Sydney city hub, three NSW region hubs and six Sydney audience guides) as checked drafts with a content-plan overview, a cohort table and editorial and QA rules. Every named farm is real and linked to its own website, with facts checked and dated. Reads like an editorial brief pack or SEO content plan.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/marked/12.0.2/marked.min.js"></script>
+<style>
+  :root{
+    --green:#2f6b3f; --green-deep:#234f30; --green-soft:#e7efe6;
+    --terracotta:#c4643a; --terracotta-soft:#f6e7df;
+    --ink:#23251f; --muted:#5d6358; --line:#ded8c9;
+    --paper:#fbf8f1; --card:#ffffff; --amber:#9a6b12; --amber-soft:#faf0d6;
+    --radius-sm:6px; --radius:12px;
+    --maxw:860px;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:var(--paper);color:var(--ink);font-family:Inter,system-ui,sans-serif;line-height:1.6;font-size:17px}
+  .wrap{max-width:var(--maxw);margin:0 auto;padding:0 20px}
+  h1,h2,h3{font-family:Fraunces,Georgia,serif;font-weight:600;line-height:1.2;color:var(--green-deep)}
+  a{color:var(--green)}
+  code{background:var(--green-soft);padding:1px 5px;border-radius:4px;font-size:.9em}
+
+  header.masthead{background:var(--green);color:#fff;padding:40px 0 34px}
+  header.masthead h1{color:#fff;margin:0 0 6px;font-size:2rem}
+  header.masthead .sub{color:#d9e7d6;font-size:1.02rem;max-width:620px}
+  .tag{display:inline-block;background:rgba(255,255,255,.16);color:#fff;border-radius:999px;padding:3px 12px;font-size:.78rem;font-weight:600;letter-spacing:.02em;margin-bottom:14px}
+
+  .banner{background:var(--amber-soft);border:1px solid #e6d19a;border-left:4px solid var(--amber);color:#5c440f;border-radius:var(--radius-sm);padding:14px 18px;margin:26px 0;font-size:.95rem}
+  .banner strong{color:#4a3609}
+
+  section.block{padding:30px 0;border-bottom:1px solid var(--line)}
+  section.block h2{font-size:1.5rem;margin:0 0 14px}
+  .lede{font-size:1.05rem;color:var(--muted)}
+
+  table.cohort{width:100%;border-collapse:collapse;font-size:.9rem;margin-top:14px}
+  table.cohort th,table.cohort td{text-align:left;padding:9px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+  table.cohort th{background:var(--green-soft);color:var(--green-deep);font-weight:600;font-family:Inter,sans-serif}
+  table.cohort tr:hover td{background:#fff}
+  table.cohort .pid{font-variant-numeric:tabular-nums;color:var(--muted);white-space:nowrap}
+  table.cohort a{font-weight:600;text-decoration:none}
+  table.cohort a:hover{text-decoration:underline}
+
+  .rulegrid{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:10px}
+  .rulecard{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:16px 18px}
+  .rulecard h3{margin:0 0 8px;font-size:1.05rem}
+  .rulecard ul{margin:0;padding-left:18px;font-size:.92rem;color:var(--muted)}
+  .rulecard li{margin:5px 0}
+
+  .toc{columns:2;column-gap:28px;margin-top:8px}
+  .toc h3{font-size:.8rem;text-transform:uppercase;letter-spacing:.06em;color:var(--terracotta);font-family:Inter,sans-serif;font-weight:600;margin:14px 0 6px;break-after:avoid}
+  .toc a{display:block;padding:3px 0;text-decoration:none;font-size:.93rem;break-inside:avoid}
+  .toc a:hover{text-decoration:underline}
+
+  article.page{padding:34px 0;border-bottom:1px solid var(--line)}
+  article.page:target{scroll-margin-top:12px}
+  .brief{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:4px 18px 10px;margin-bottom:22px;font-size:.88rem}
+  .brief .pill{display:inline-block;background:var(--green-soft);color:var(--green-deep);border-radius:999px;padding:2px 10px;font-size:.74rem;font-weight:600;margin:10px 8px 0 0}
+  .brief .pill.alt{background:var(--terracotta-soft);color:#8f3f1c}
+  .brief dl{display:grid;grid-template-columns:auto 1fr;gap:4px 14px;margin:12px 0 2px}
+  .brief dt{color:var(--muted);font-weight:600}
+  .brief dd{margin:0}
+  .brief .kw{color:var(--green-deep);font-weight:600}
+
+  .body :first-child{margin-top:0}
+  .body h1{font-size:1.9rem;margin:0 0 6px}
+  .body h2{font-size:1.3rem;margin:30px 0 10px;padding-top:4px}
+  .body h3{font-size:1.08rem;color:var(--terracotta);margin:20px 0 6px}
+  .body table{width:100%;border-collapse:collapse;font-size:.86rem;margin:14px 0;display:block;overflow-x:auto}
+  .body th,.body td{border:1px solid var(--line);padding:7px 9px;text-align:left;vertical-align:top;min-width:92px}
+  .body th{background:var(--green-soft);color:var(--green-deep);font-weight:600}
+  .body ul,.body ol{padding-left:22px}
+  .body li{margin:4px 0}
+  .body blockquote{border-left:3px solid var(--terracotta);margin:12px 0;padding:2px 14px;color:var(--muted)}
+  .rr{background:var(--amber-soft);color:#6a4c0d;border-radius:4px;padding:0 5px;font-size:.85em;font-weight:500;border:1px solid #ecd9a4}
+  .ilink{background:#eef2ec;color:var(--green-deep);border:1px solid var(--line);border-radius:4px;padding:0 6px;font-size:.88em;white-space:nowrap}
+  .wordcount{font-size:.8rem;color:var(--muted);margin-top:6px}
+
+  .totop{display:inline-block;margin-top:14px;font-size:.84rem;color:var(--muted);text-decoration:none}
+  .totop:hover{color:var(--green)}
+
+  footer{padding:28px 0 60px;color:var(--muted);font-size:.86rem}
+
+  @media (max-width:640px){
+    .rulegrid{grid-template-columns:1fr}
+    .toc{columns:1}
+    body{font-size:16px}
+    header.masthead h1{font-size:1.6rem}
+  }
+</style>
+</head>
+<body>
+<header class="masthead">
+  <div class="wrap">
+    <span class="tag">Content pack · Phase 1 launch cohort</span>
+    <h1>Visit My Farm: P1 Content Pack</h1>
+    <p class="sub">Full drafts of all 17 Phase 1 launch pages, written to the content planner's templates and section blueprints. Publish-ready prose, with each farm fact checked against the farm's own site and dated, or flagged to confirm.</p>
+  </div>
+</header>
+
+<div class="wrap" id="top">
+
+  <div class="banner">
+    <strong>Draft status: checked, not yet published.</strong> Every farm named across these pages is a real, independent business, linked to its own website with facts checked on that site and a check date shown. The state and region guides name the farms; the national and city hubs link to those guides. Following the planner's own rules, no farm names, prices, drive times, distances or dates have been invented. The pages still need a final verifier pass, then Prakash's recorded approval, before anything goes to a live domain.
+  </div>
+
+  <div class="banner">
+    <strong>Sydney cohort: editorial-guide model.</strong> The Hunter Valley, Southern Highlands and Hawkesbury region pages now name real, independent farms, each linked to its own website and checked on its own site by 26 December 2026, except where a row notes that the farm's own site could not be read or a detail could not be reproduced, under a clear notice that they are not yet bookable on Visit My Farm. This moves those pages from a listings model to an editorial guide and needs Prakash's sign-off before any live publish. The national hub and the six state hub pages carry the same not-yet-bookable notice. All six state hubs now name real, independent farms, each linked to its own website: New South Wales through its three linked regions, and the other five directly on each state page.
+  </div>
+
+  <section class="block" id="overview">
+    <h2>What this pack is</h2>
+    <p class="lede">The planner lists 334 candidate pages across the backlog. This pack covers only the <strong>Phase 1 launch cohort of 17 pages</strong> from the Launch Queue, the ones meant to go live first. The strategy is city-led discovery with regional depth: national and state hubs give structure, the Sydney city hub and its audience guides capture real trip-planning demand, and three NSW region hubs add local depth.</p>
+    <p>Editorial target for the cohort is about 24,480 words. Each draft follows its template's section blueprint (heading order and word budget), opens with a direct answer, uses comparison tables where they help a decision, and ends with the planner's standard call to action, "Find a farm to visit".</p>
+
+    <h3 style="font-size:1.1rem;margin-top:22px">The 17 pages</h3>
+    <table class="cohort">
+      <thead><tr><th>#</th><th>Page</th><th>URL path</th><th>Template</th><th>Words</th></tr></thead>
+      <tbody>
+        <tr><td class="pid">1 · VMF-001</td><td><a href="#vmf-001">Explore Farm Visits and Stays across Australia</a></td><td><code>/regions</code></td><td>All regions hub</td><td>900</td></tr>
+        <tr><td class="pid">2 · VMF-002</td><td><a href="#vmf-002">Farm Visits and Farm Stays in New South Wales</a></td><td><code>/regions/nsw</code></td><td>State hub</td><td>1100</td></tr>
+        <tr><td class="pid">3 · VMF-003</td><td><a href="#vmf-003">Farm Visits in Victoria</a></td><td><code>/regions/vic</code></td><td>State hub</td><td>1100</td></tr>
+        <tr><td class="pid">4 · VMF-004</td><td><a href="#vmf-004">Farm Visits and Farm Stays in Queensland</a></td><td><code>/regions/qld</code></td><td>State hub</td><td>1100</td></tr>
+        <tr><td class="pid">5 · VMF-005</td><td><a href="#vmf-005">Farm Visits and Farm Stays in South Australia</a></td><td><code>/regions/sa</code></td><td>State hub</td><td>1100</td></tr>
+        <tr><td class="pid">6 · VMF-006</td><td><a href="#vmf-006">Farm Visits and Farm Stays in Western Australia</a></td><td><code>/regions/wa</code></td><td>State hub</td><td>1100</td></tr>
+        <tr><td class="pid">7 · VMF-007</td><td><a href="#vmf-007">Farm Visits and Farm Stays in Tasmania</a></td><td><code>/regions/tas</code></td><td>State hub</td><td>1100</td></tr>
+        <tr><td class="pid">8 · VMF-008</td><td><a href="#vmf-008">Farm Visits and Country Escapes from Sydney</a></td><td><code>/from/sydney</code></td><td>City hub</td><td>2000</td></tr>
+        <tr><td class="pid">9 · VMF-016</td><td><a href="#vmf-016">Farm Visits and Farm Stays in Hunter Valley</a></td><td><code>/regions/nsw/hunter-valley</code></td><td>Region hub</td><td>1260</td></tr>
+        <tr><td class="pid">10 · VMF-017</td><td><a href="#vmf-017">Farm Visits in Hawkesbury</a></td><td><code>/regions/nsw/hawkesbury</code></td><td>Region hub</td><td>1260</td></tr>
+        <tr><td class="pid">11 · VMF-018</td><td><a href="#vmf-018">Farm Visits in Southern Highlands</a></td><td><code>/regions/nsw/southern-highlands</code></td><td>Region hub</td><td>1260</td></tr>
+        <tr><td class="pid">12 · VMF-053</td><td><a href="#vmf-053">School Holiday Farm Trips from Sydney</a></td><td><code>/from/sydney/school-holiday-farm-trips</code></td><td>Holiday</td><td>1830</td></tr>
+        <tr><td class="pid">13 · VMF-054</td><td><a href="#vmf-054">Farm Visits near Sydney for Kids</a></td><td><code>/from/sydney/farm-visits-with-kids</code></td><td>Family compare</td><td>1800</td></tr>
+        <tr><td class="pid">14 · VMF-055</td><td><a href="#vmf-055">Where to Take Overseas Friends near Sydney</a></td><td><code>/from/sydney/overseas-friends</code></td><td>Overseas</td><td>1850</td></tr>
+        <tr><td class="pid">15 · VMF-056</td><td><a href="#vmf-056">Where to Take Visiting Parents near Sydney</a></td><td><code>/from/sydney/visiting-parents</code></td><td>Parents</td><td>1760</td></tr>
+        <tr><td class="pid">16 · VMF-057</td><td><a href="#vmf-057">Farm Weekends near Sydney for Kids, Parents and Grandparents</a></td><td><code>/from/sydney/three-generation-farm-weekend</code></td><td>Group stay</td><td>1980</td></tr>
+        <tr><td class="pid">17 · VMF-058</td><td><a href="#vmf-058">Farm Weekends within About 3 to 4 Hours of Sydney</a></td><td><code>/from/sydney/weekend-farm-escapes</code></td><td>Group stay</td><td>1980</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section class="block" id="rules">
+    <h2>How these were written</h2>
+    <div class="rulegrid">
+      <div class="rulecard">
+        <h3>Facts and sourcing</h3>
+        <ul>
+          <li>No invented farms, prices, drive times, distances, dates or facilities.</li>
+          <li>No fact is published without a source; anything that cannot be verified on a first-party or official page is left out rather than guessed.</li>
+          <li>School term dates, student-free days and public holidays are treated as three different things; Easter 2027 is not assumed to fall inside the April holidays.</li>
+          <li>Paid or affiliate placements are to be disclosed; no sponsor is called "best" without a stated, fair method.</li>
+        </ul>
+      </div>
+      <div class="rulecard">
+        <h3>Reader and travel</h3>
+        <ul>
+          <li>Drive times are approximate and one way; about 3 to 4 hours one way is an outer short-break ceiling, not a day-trip default.</li>
+          <li>Specific verified features are stated rather than labels like "accessible"; no assumptions about a reader's age or ability.</li>
+          <li>Plain Australian English, one descriptive H1 per page, keyword used naturally.</li>
+          <li>House style: no em or en dashes, no decorative kickers, action calls are plain.</li>
+        </ul>
+      </div>
+      <div class="rulecard">
+        <h3>Build and technical</h3>
+        <ul>
+          <li>Crawlable HTML links, self-canonical, Article and BreadcrumbList schema only.</li>
+          <li>Do not index empty pages or every filter combination.</li>
+          <li>Internal links point to the planned site paths shown as chips in each draft.</li>
+          <li>Remove any localhost links before publish.</li>
+        </ul>
+      </div>
+      <div class="rulecard">
+        <h3>Before publish (gates)</h3>
+        <ul>
+          <li>Fill every placeholder from a cited source (official calendars for dates, each farm's own listing for the rest, with a check date).</li>
+          <li>Run the planner's publication QA checks.</li>
+          <li>Verifier sign-off on every page.</li>
+          <li>Prakash's approval before anything goes to a live domain.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="contents">
+    <h2>Contents</h2>
+    <nav class="toc">
+      <h3>Hubs</h3>
+      <a href="#vmf-001">Australia (all regions hub)</a>
+      <a href="#vmf-002">New South Wales</a>
+      <a href="#vmf-003">Victoria</a>
+      <a href="#vmf-004">Queensland</a>
+      <a href="#vmf-005">South Australia</a>
+      <a href="#vmf-006">Western Australia</a>
+      <a href="#vmf-007">Tasmania</a>
+      <a href="#vmf-008">Sydney city hub</a>
+      <h3>NSW region hubs</h3>
+      <a href="#vmf-016">Hunter Valley</a>
+      <a href="#vmf-017">Hawkesbury</a>
+      <a href="#vmf-018">Southern Highlands</a>
+      <h3>Sydney audience guides</h3>
+      <a href="#vmf-053">School holiday farm trips</a>
+      <a href="#vmf-054">Farm visits for kids</a>
+      <a href="#vmf-055">Overseas friends</a>
+      <a href="#vmf-056">Visiting parents</a>
+      <a href="#vmf-057">Three-generation weekend</a>
+      <a href="#vmf-058">Weekend farm escapes</a>
+    </nav>
+  </section>
+
+  <!-- ============ PAGES ============ -->
+
+  <article class="page" id="vmf-001">
+    <div class="brief">
+      <span class="pill">VMF-001</span><span class="pill">All regions hub</span><span class="pill alt">Destination discovery</span>
+      <dl>
+        <dt>URL</dt><dd><code>/regions</code></dd>
+        <dt>Primary keyword</dt><dd class="kw">farm visits australia</dd>
+        <dt>Word target</dt><dd>900</dd>
+        <dt>SEO title</dt><dd>Explore Farm Visits and Stays across Australia</dd>
+        <dt>Meta</dt><dd>Browse farm visits and farm stays across every Australian state. Compare regions, departure cities and experiences to plan a day trip or short break.</dd>
+        <dt>Primary CTA</dt><dd>Find a farm to visit</dd>
+      </dl>
+    </div>
+    <script type="text/markdown"># Explore Farm Visits and Stays across Australia
+
+> Editorial guide, checked 26 December 2026. Visit My Farm is building this into a guide to real, independent farms across Australia, linking to each farm's own website. The farms are not yet bookable here. The New South Wales regions and the five state pages (Victoria, Queensland, South Australia, Western Australia and Tasmania) now name real, independent farms, each linked to its own website.
+
+Farm visits across Australia range from a few hours picking fruit to an overnight stay on a working property. Use this page to narrow down by state, by the city you are leaving from, and by the kind of day you want, then open each region's guide to see what is on offer.
+
+## How to choose a farm destination
+
+Start with three simple questions. How far are you willing to travel in one direction? Are you after a short day visit or an overnight stay? And who is coming with you, for example young children, a group of friends, or grandparents. Your answers point you toward a region and a type of farm. From there, read each farm's own page for the specific details that matter, such as what you can see and do, what is included, and what to bring. Treat drive times as approximate and always one way.
+
+## Browse states and regional collections
+
+Each state has its own mix of landscapes and farm types. Browse a state hub to see the regions within it and the experiences each region offers.
+
+- [Farm visits in New South Wales](/regions/nsw)
+- [Farm visits in Victoria](/regions/vic)
+- [Farm visits in Queensland](/regions/qld)
+- [Farm visits in South Australia](/regions/sa)
+- [Farm visits in Western Australia](/regions/wa)
+- [Farm visits in Tasmania](/regions/tas)
+
+A state hub groups farms into regional collections, so you can compare a coastal dairy district against an inland orchard belt without opening dozens of listings. If you already know roughly where you want to go, the regional view is usually the fastest way in. If you are still deciding, skim a couple of state hubs and see which regions keep appealing to you. Seasonality matters too, so check with each farm which months an activity such as fruit picking or lambing actually runs, rather than assuming.
+
+## Choose a departure city and travel band
+
+Plan around how far a farm is from home. Our city guides group farms by approximate one way travel bands, so you can see what sits close by and what calls for a longer run.
+
+- [Farm visits from Sydney](/from/sydney)
+- Melbourne (guide coming soon)
+- Brisbane (guide coming soon)
+- Adelaide (guide coming soon)
+- Perth (guide coming soon)
+- Hobart (guide coming soon)
+- Canberra (guide coming soon)
+- Newcastle (guide coming soon)
+
+As a rough guide, a nearby farm can suit a relaxed day trip, while anything approaching three to four hours one way is better treated as an overnight stay rather than a there and back day. That upper band is a ceiling for a short break, not a default. Confirm the actual distance and road conditions for any farm before you commit, since these change with location and season.
+
+## Choose an experience or group type
+
+Farms differ widely in what they let visitors do. Deciding on the experience first often matters more than the exact location. Common options include:
+
+- Fruit and vegetable picking, where you harvest produce in season
+- Farm stays, where you sleep on or near a working property
+- Animal experiences, such as feeding, milking demonstrations or close viewing
+- Wineries and cellar doors, often alongside food
+- Family friendly farms with activities aimed at younger children
+- Larger properties that can take groups, school outings or celebrations
+
+Match the experience to who is travelling. Each farm's own page states the specific activities available, any age guidance set by the farm, and whether booking ahead is required. Read these details rather than relying on a general label.
+
+## Plan a day trip versus a stay
+
+A day visit works best when the farm is a comfortable drive from home and you mainly want to see one or two things, for example a pick your own session or an animal feeding. Leave room for travel both ways and for the farm closing earlier than a shop would.
+
+An overnight stay suits longer distances, multiple activities, or simply a slower pace. It also helps with early morning farm routines that a day visitor would miss. If a farm sits toward the outer end of your travel band, an overnight stay usually makes the trip more enjoyable and less rushed. Always check opening days, booking requirements and what is included before you set out, because these vary from farm to farm.
+
+## Frequently asked questions
+
+**Do I need to book a farm visit in advance?**
+Often yes, especially for farm stays, group visits and seasonal picking. Check with each farm, as requirements differ.
+
+**Are farm visits suitable for young children?**
+Many are, but suitability depends on the specific activities and any age guidance the farm sets. Read the farm's own page.
+
+**How far should I expect to drive?**
+It depends on where you start. Use the city guides above for approximate one way travel bands and confirm the exact distance per farm.
+
+**Can I visit in any season?**
+Check current dates with the farm before planning around them.
+
+Next step: choose a state and open its hub, then each region's guide, to see the farms. Each state hub now names real farms, each linked to its own website, with New South Wales covered region by region. These farms are not yet bookable on Visit My Farm, which is working to add bookable farm listings.</script>
+    <div class="body"></div>
+    <a class="totop" href="#top">Back to top</a>
+  </article>
+
+  <article class="page" id="vmf-002">
+    <div class="brief">
+      <span class="pill">VMF-002</span><span class="pill">State hub</span><span class="pill alt">Destination discovery</span>
+      <dl>
+        <dt>URL</dt><dd><code>/regions/nsw</code></dd>
+        <dt>Primary keyword</dt><dd class="kw">farm visits new south wales</dd>
+        <dt>Word target</dt><dd>1100</dd>
+        <dt>SEO title</dt><dd>Farm Visits and Farm Stays in New South Wales</dd>
+        <dt>Meta</dt><dd>Compare farm visits and farm stays across New South Wales regions, from the Hunter Valley to the Southern Highlands, by experience and departure city.</dd>
+        <dt>Primary CTA</dt><dd>Find a farm to visit</dd>
+      </dl>
+    </div>
+    <script type="text/markdown"># Farm Visits and Farm Stays in New South Wales
+
+> Editorial guide, checked 26 December 2026. The regions and farms below are real and independent, and each regional guide links to farms on their own websites. They are not yet bookable on Visit My Farm. Confirm opening days, prices and what is on offer with each farm before you travel.
+
+New South Wales offers farm visits and farm stays across a wide spread of regions, from river valleys and vineyards to cool highland country. This page helps you compare those regions, see which experiences each is known for, and plan around the city you are leaving from. Treat all drive times as approximate and one way, and open each region's guide, which links to farms' own pages, to confirm the details.
+
+## Quick state introduction and who it suits
+
+NSW suits visitors who want choice. Families can find farms with hands on activities for children, couples can pair a farm stay with food and wine, and groups can look for larger properties. Because the state covers coastal, inland and highland areas, growing seasons and the available experiences vary by region. Decide roughly how far you want to travel and whether you want a day visit or an overnight stay, then use the comparison below to shortlist a region.
+
+## Compare regions and available experiences
+
+The table below sets out NSW regions, an approximate one-way drive guide, and the kinds of experiences each region tends to offer. Each region below links to its own guide, which names real farms. Confirm current details with each farm before planning.
+
+| Region | Approx one way drive | Known experiences | Day visit or stay |
+| --- | --- | --- | --- |
+| [Hunter Valley](/regions/nsw/hunter-valley) | about 2 to 2.5 hours | An alpaca farmstay, a heritage working farm, a lavender farm and a meet-and-feed animal farm; also known for food and wine | Day trip or overnight stay |
+| [Hawkesbury](/regions/nsw/hawkesbury) | about 1 to 1.5 hours | Pick-your-own orchards at Bilpin, a cider orchard with farm animals, and a community working garden near Richmond | Day trip |
+| [Southern Highlands](/regions/nsw/southern-highlands) | about 1.5 hours | Regenerative farms (which farm to rebuild the soil) and a honey-farm apiary (where bees are kept) | Day trip, some booked tours |
+
+Open any region above to see its current collection of farms.
+
+## Farm visits by departure city
+
+Two departure points are useful to plan around. Our city guides group farms by approximate one way travel bands so you can see what is close and what calls for a longer trip.
+
+- [Farm visits from Sydney](/from/sydney)
+- Newcastle (guide coming soon)
+
+From Sydney or Newcastle, which regions work as a day trip and which are better overnight depends on the drive. As a rough guide, anything approaching three to four hours one way is best treated as a short break rather than a day trip. Confirm the actual distance for each farm, since it varies with the exact location and the roads you take.
+
+## Family day visits and what to look for
+
+If you are travelling with children, choose by the specific activities a farm offers rather than a general label. Each farm's own page states exactly what visitors can do and any age guidance the farm has set. Look for concrete details such as:
+
+- Pick your own fruit or vegetables in season
+- Animal feeding or milking demonstrations at set times
+- Tractor or property tours with a guide
+- Open space for children to move around safely under supervision
+- On site toilets, parking and shaded areas, where the farm lists them
+
+Rather than assuming a farm is suitable for a particular age or ability, read the listed features and plan around what is actually described. If something specific matters to your group, such as step-free access to a particular area, check the farm's own page and contact the farm to confirm.
+
+## Farm stays and short breaks
+
+A farm stay suits longer distances and a slower pace, and it lets you experience early morning routines a day visitor would miss. Read each farm's own page to see whether it offers a self-contained cottage or a room on a working property, what is included, how many guests it takes, and what you need to bring. In the Hunter Valley, an alpaca farm at Broke takes overnight guests; see the [Hunter Valley guide](/regions/nsw/hunter-valley). Regions toward the outer end of your travel band are usually more enjoyable as an overnight stay than a rushed day trip. Book ahead where required, as farm stays often have limited availability. Confirm check-in details, meals and any farm activities directly with the farm.
+
+## Seasonal planning and useful guides
+
+Which experiences are on offer can change with the season, so check current dates with each farm rather than assuming. When planning, allow for shorter farm opening hours than a typical shop, weather that can change your plans, and the possibility that activities are weather dependent. For region specific help, use the linked regional collections above, and for departure planning use the [Sydney](/from/sydney) city guide.
+
+## Frequently asked questions
+
+**Which NSW region is best for a first farm visit?**
+There is no single best region. Pick by travel distance, the experience you want and who is coming, then compare the linked regions above.
+
+**Do NSW farm visits need booking?**
+Often yes, especially farm stays, group visits and seasonal picking. Each farm's own page states its requirements.
+
+**How far is a farm visit from Sydney or Newcastle?**
+It varies by farm. Use the city guides for approximate one-way bands and confirm the exact distance with the farm.
+
+**Are NSW farms suitable for young children or for people with limited mobility?**
+It depends on the specific farm. Read the listed activities and features, and contact the farm to confirm anything specific your group needs.
+
+**When is the best time of year to visit?**
+Check the farm's own page for current dates before planning around a season.
+
+Next step: see each region's guide for real farms and links to their own pages, the [Hawkesbury](/regions/nsw/hawkesbury), the [Southern Highlands](/regions/nsw/southern-highlands) and the [Hunter Valley](/regions/nsw/hunter-valley). These farms are not yet bookable on Visit My Farm, which is working to add bookable farm listings.</script>
+    <div class="body"></div>
+    <a class="totop" href="#top">Back to top</a>
+  </article>
+
+  <article class="page" id="vmf-003">
+    <div class="brief">
+      <span class="pill">VMF-003</span><span class="pill">State hub</span><span class="pill alt">Destination discovery</span>
+      <dl>
+        <dt>URL</dt><dd><code>/regions/vic</code></dd>
+        <dt>Primary keyword</dt><dd class="kw">farm visits victoria</dd>
+        <dt>Word target</dt><dd>1100</dd>
+        <dt>SEO title</dt><dd>Farm Visits in Victoria</dd>
+        <dt>Meta</dt><dd>Plan farm visits across Victoria, from the Yarra Valley orchards and lavender to a Gippsland berry farm, within a day trip of Melbourne.</dd>
+        <dt>Primary CTA</dt><dd>Find a farm to visit</dd>
+      </dl>
+    </div>
+    <script type="text/markdown"># Farm Visits in Victoria
+
+> Editorial guide, checked 26 December 2026. The farms named below are real, independent businesses, each linked to its own website, with details checked on that site on the date shown. They are not yet bookable on Visit My Farm, so please confirm opening days and prices and book directly with each farm. Drive times are approximate and one way.
+
+## A quick look at Victoria and who it suits
+
+Victoria has farms open to visitors within a short drive of Melbourne, from the orchards and lavender rows of the Yarra Valley to an animal farm on the Mornington Peninsula, with others towards Daylesford and out in Gippsland that are a longer drive. The farms below are a first set we have checked; we will add more as each is researched.
+
+This page suits a few groups: families after a hands-on day with animals and seasonal picking, couples and friends after a quiet day in the country, and anyone who wants to buy direct from growers or see how food is produced.
+
+## Farms you can visit in Victoria
+
+Every farm below was checked on its own website on 26 December 2026. Confirm opening days and prices with the farm before you travel, because they change through the season.
+
+| Farm | Where | What you can do | Approx one-way drive from Melbourne |
+|---|---|---|---|
+| [Cherryhill Orchards](https://www.cherryhill.com.au/) | Coldstream and Wandin East, Yarra Valley | Cherry picking in season, Blossom Festival | about 1 hour |
+| [Rayners Orchard](https://www.raynersorchard.com.au/) | Woori Yallock, Yarra Valley | Guided tractor orchard tour, fruit tasting, cafe | about 1 to 1.25 hours |
+| [Warratina Lavender Farm](https://warratinalavender.com.au/) | Wandin North, Yarra Valley | Lavender rows, tea house, shop | about 1 hour |
+| [Lavandula Swiss Italian Farm](http://www.lavandula.com.au/) | Shepherds Flat, near Daylesford | Gardens, farm animals, restaurants, farm store | about 1.5 hours |
+| [The Berry Dairy](https://theberrydairy.com.au/) | Maffra, Gippsland | Strawberry picking, petting farm, dog park, cafe | about 2.5 to 3 hours |
+| [Rain, Hayne and Shine Farmyard](https://www.rhsfarm.com.au/) | Balnarring, Mornington Peninsula | Hands-on animal farm, feeding, pony and tractor rides | about 1.25 hours |
+
+**Cherryhill Orchards** runs pick-your-own cherries in season; its own site says picking is back from 20 November 2026 and the orchards open from November through to early January. It does not publish a picking price or daily hours, so check its site on the day you plan to go.
+
+**Rayners Orchard** at Woori Yallock is open every day 9am to 5pm, closed Christmas Day. The visit is a guided Orchard Adventure tractor tour that tastes a range of orchard fruits and feeds animals; fruit you pick on the tour is $7 per kilogram (its own site, checked 26 December 2026). Book the tour through the farm.
+
+**Warratina Lavender Farm** is open Wednesday to Sunday 10am to 4pm, with lavender at its best from mid November to the end of December; it closes on 25 and 26 December 2026. It has a tea house and a shop. It does not publish an entry price online, so check before you go.
+
+**Lavandula**, at Shepherds Flat near Daylesford, is open seven days (closed 24 and 25 December), with gardens, olive groves and lavender paddocks, farm animals, several places to eat and a farm store. Exact daily hours and any entry fee are not on the page we read, so confirm on its site.
+
+**The Berry Dairy** near Maffra in Gippsland has pick-your-own strawberries (season October to May), a petting farm, playgrounds, a fenced off-leash dog park and a licensed cafe. It is open Thursday to Monday 10am to 4pm (Friday to 6pm) and every day from 27 December to 4 January. Entry to the cafe, playgrounds and dog park is free; a Farm Pass covers the strawberry fields and farm activities; check its current price with the farm.
+
+**Rain, Hayne and Shine Farmyard** at Balnarring on the Mornington Peninsula is a hands-on animal farm, open Saturday to Wednesday 10am to 4pm (last entry 3pm) and on Victorian school and public holidays except Christmas Day, and closed on days of total fire ban. Its own site lists admission at $17 for adults and children over two, under twos free, a family of four $65, and $15 with a Companion Card; pony rides are $5.
+
+Any paid placement or affiliate link will be labelled where it appears. We do not call a farm the "best" in a region without saying how we compared.
+
+## Getting there from Melbourne
+
+From Melbourne, the Yarra Valley and Mornington Peninsula farms above make a realistic day trip, while Gippsland and the Daylesford area sit further out and make a longer day. Drive times on this page are approximate and one way, so confirm them with a current maps service and allow extra for traffic, roadworks and stops. If you are starting from a regional town, check the farm's own page for directions, as farm driveways are often off the main road.
+
+## Family day visits and what to look for
+
+Several farms above are built around families. Rain, Hayne and Shine and The Berry Dairy offer animal feeding and close contact, while Cherryhill, Rayners and The Berry Dairy offer seasonal picking. Look at what each farm's own page names for the day you are going, since activities and any age rules vary.
+
+We describe a specific feature, such as a step-free path or a sealed car park, only where a farm has confirmed it. Please check the farm's own page and contact the farm if you have a specific access requirement.
+
+## Farm stays and short breaks
+
+All six Victorian farms listed here are day visits. No Victorian farm stay is listed yet; we will add one here once we can link to it on its own website.
+
+## Seasonal planning
+
+What you can do on a Victorian farm shifts with the season. Cherries run roughly from late November into early January (Cherryhill, Rayners); lavender is at its best from mid November to the end of December (Warratina); strawberries at The Berry Dairy run from October to May. Book ahead for school holidays and long weekends, dress for the paddock, and check the weather the morning you travel.
+
+## Frequently asked questions
+
+**When is the best time for farm visits in Victoria?**
+It depends on the activity: cherries and lavender suit late spring and early summer, while the animal farms are open much of the year. Check each farm's own page for its season.
+
+**Can I visit a Victorian farm as a day trip from Melbourne?**
+Yes. The Yarra Valley and Mornington Peninsula farms above are within about an hour or so; confirm the one-way drive, as times are approximate.
+
+**Are the farms suitable for young children?**
+Many list family activities, but features and age rules vary. Read the farm's own page and contact the farm about your group.
+
+**Do I need to book in advance?**
+Often yes, especially for guided tours and in holidays. Booking rules are on each farm's own page.
+
+## Next step
+
+This Victoria guide names a first set of real farms, each linking to its own website, and we will add more as they are checked. Victorian farms are not yet bookable on Visit My Farm, which is working to add bookable farm listings.</script>
+    <div class="body"></div>
+    <a class="totop" href="#top">Back to top</a>
+  </article>
+
+  <article class="page" id="vmf-004">
+    <div class="brief">
+      <span class="pill">VMF-004</span><span class="pill">State hub</span><span class="pill alt">Destination discovery</span>
+      <dl>
+        <dt>URL</dt><dd><code>/regions/qld</code></dd>
+        <dt>Primary keyword</dt><dd class="kw">farm visits queensland</dd>
+        <dt>Word target</dt><dd>1100</dd>
+        <dt>SEO title</dt><dd>Farm Visits and Farm Stays in Queensland</dd>
+        <dt>Meta</dt><dd>Plan farm visits across Queensland's Scenic Rim and Gold Coast hinterland: alpacas, camels, a lavender vineyard and a working dairy, within easy reach of Brisbane.</dd>
+        <dt>Primary CTA</dt><dd>Find a farm to visit</dd>
+      </dl>
+    </div>
+    <script type="text/markdown"># Farm Visits and Farm Stays in Queensland
+
+> Editorial guide, checked 26 December 2026. The farms named below are real, independent businesses, each linked to its own website, with details checked on that site on the date shown. They are not yet bookable on Visit My Farm, so please confirm opening days and prices and book directly with each farm. Drive times are approximate and one way.
+
+## A quick look at Queensland and who it suits
+
+Most of the Queensland farms you can visit within easy reach of Brisbane sit in the Scenic Rim and the Gold Coast hinterland: a lavender vineyard, a camel farm, an alpaca farm, a working dairy and a sheep cheesery. The farms below are a first set we have checked, and we will add more, including regions further north, as each is researched.
+
+This page suits families after a hands-on day with animals, couples and friends after a day in the country, and anyone who wants to buy direct from growers.
+
+## Farms you can visit in Queensland
+
+Every farm below was checked on its own website on 26 December 2026. Confirm opening days and prices with the farm before you travel, because they change through the season.
+
+| Farm | Where | What you can do | Approx one-way drive from Brisbane |
+|---|---|---|---|
+| [Kooroomba Vineyard and Lavender Farm](https://www.kooroomba.com.au/) | Mount Alford, Scenic Rim | Lavender fields in season, cellar door, restaurant | about 1.5 hours |
+| [Summer Land Camels](https://summerlandcamels.com.au/) | Harrisville, Scenic Rim | Camel tours and rides, cafe, farm shop | about 1 hour |
+| [Mountview Alpaca Farm](https://mountviewfarm.com.au/) | Canungra, Gold Coast hinterland | Alpaca walks and feeding, picnics | about 1.25 hours |
+| [Tommerup's Dairy Farm](https://www.tommerupsdairyfarm.com.au/) | Kerry Valley, Scenic Rim | Farm events, picnic days, farm stay | about 75 minutes |
+| [Towri Sheep Cheeses](https://towrisheepcheeses.com.au/) | Allenview, Scenic Rim | Monthly open day, bus tours, cheese classes | about 1 hour |
+
+**Kooroomba** at Mount Alford is open Wednesday to Friday 10am to 3pm and weekends 10am to 4pm, closed Monday and Tuesday. Its own site notes the whole venue, including the lavender fields, is closed to the public from 21 December to 6 January 2027. A cellar door tasting is three wines for $10 or the whole range for $15. Lavender is seasonal, roughly June to October.
+
+**Summer Land Camels** at Harrisville offers camel tours and rides, a cafe and a farm shop, and is open 9am to 3pm every day (closed on some public holidays). Entry is free, except for some special events; individual tour and ride prices are not published on the pages we read, so check its site.
+
+**Mountview Alpaca Farm** at Canungra, inside O'Reilly's Canungra Valley Vineyards, is open daily 9am to 4pm, closed Good Friday and Christmas Day. Alpaca experiences on its own site start from $24.50 for a 30-minute experience (minimum two people) up to a 60-minute VIP experience from $55, with family and group deals. Under-15s need a paying adult. Book online.
+
+**Tommerup's Dairy Farm** in the Kerry Valley is a working dairy where bookings are essential and there are no walk-in day visits; its Farm Larder is open on Saturdays 10am to 2pm, and it runs farm events, picnic days and farm-stay accommodation. Prices are not published, so book through the farm.
+
+**Towri Sheep Cheeses** at Allenview is open to the public on the first Saturday of each month, with weekly bus tours and monthly sheep cheese-making classes. Exact hours and prices are not on its site, so check before you go.
+
+Any paid placement or affiliate link will be labelled where it appears. We do not call a farm the "best" in a region without saying how we compared.
+
+## Getting there from Brisbane
+
+From Brisbane, all of the Scenic Rim and Gold Coast hinterland farms above are within about an hour and a half and make a comfortable day trip. Drive times on this page are approximate and one way, so confirm them with a current maps service and allow extra for traffic and stops. If you are starting from the Gold Coast or a regional town, check the farm's own page for directions.
+
+## Family day visits and what to look for
+
+Mountview Alpaca Farm and Summer Land Camels are built around close animal contact, and Tommerup's runs family picnic days and school visits. Look at what each farm's own page names for the day you are going, since activities and age rules vary.
+
+We describe a specific access feature only where a farm has confirmed it, so please check the farm's own page and contact the farm about any specific requirement.
+
+## Farm stays and short breaks
+
+Tommerup's Dairy Farm offers farm-stay accommodation on a working dairy in the Kerry Valley, booked directly with the farm. We will add more Queensland farm stays here as each is checked.
+
+## Seasonal planning
+
+Lavender at Kooroomba is seasonal, roughly June to October, and the venue closes to the public from 21 December to 6 January 2027. The camel and alpaca farms run much of the year. Book ahead for school holidays, dress for the paddock, and check the weather and any fire or heat advice the morning you travel.
+
+## Frequently asked questions
+
+**When is the best time for farm visits in Queensland?**
+It depends on the activity: lavender at Kooroomba suits the cooler months, while the animal farms are open much of the year. Check each farm's own page for its season.
+
+**Can I visit a Queensland farm as a day trip from Brisbane?**
+Yes. The Scenic Rim and Gold Coast hinterland farms above are all within about an hour and a half; confirm the one-way drive, as times are approximate.
+
+**Are the farms suitable for young children?**
+Several list family activities, but features and age rules vary. Read the farm's own page and contact the farm about your group.
+
+**Do I need to book in advance?**
+Often yes. Tommerup's requires bookings with no walk-in day visits, and alpaca experiences are booked online. Booking rules are on each farm's own page.
+
+## Next step
+
+This Queensland guide names a first set of real farms, each linking to its own website, and we will add more, including regions further north, as they are checked. Queensland farms are not yet bookable on Visit My Farm, which is working to add bookable farm listings.</script>
+    <div class="body"></div>
+    <a class="totop" href="#top">Back to top</a>
+  </article>
+
+  <article class="page" id="vmf-005">
+    <div class="brief">
+      <span class="pill">VMF-005</span><span class="pill">State hub</span><span class="pill alt">Destination discovery</span>
+      <dl>
+        <dt>URL</dt><dd><code>/regions/sa</code></dd>
+        <dt>Primary keyword</dt><dd class="kw">farm visits south australia</dd>
+        <dt>Word target</dt><dd>1100</dd>
+        <dt>SEO title</dt><dd>Farm Visits and Farm Stays in South Australia</dd>
+        <dt>Meta</dt><dd>Find farm visits across South Australia's Adelaide Hills and Barossa: pick-your-own strawberries, apples and flowers, lavender farms and alpacas, then check each farm's own site.</dd>
+        <dt>Primary CTA</dt><dd>Find a farm to visit</dd>
+      </dl>
+    </div>
+    <script type="text/markdown"># Farm Visits and Farm Stays in South Australia
+
+> Editorial guide, checked 26 December 2026. The farms named below are real, independent businesses, each linked to its own website, with details checked on that site on the date shown. They are not yet bookable on Visit My Farm, so please confirm opening days and prices and book directly with each farm. Drive times are approximate and one way.
+
+## A quick look at South Australia and who it suits
+
+Many of the farms you can visit near Adelaide sit in the Adelaide Hills, with others in the Barossa Valley and south of the city: pick-your-own strawberries, apples and flowers, lavender farms and an alpaca and wine farm. The farms below are a first set we have checked, and we will add more as each is researched.
+
+This page suits families after a hands-on day, couples and friends after a day in the country, and anyone who wants to buy direct from growers.
+
+## Farms you can visit in South Australia
+
+Every farm below was checked on its own website on 26 December 2026. Confirm opening days and prices with the farm before you travel, because they change through the season.
+
+| Farm | Where | What you can do | Approx one-way drive from Adelaide |
+|---|---|---|---|
+| [Beerenberg Farm](https://www.beerenberg.com.au/) | Hahndorf, Adelaide Hills | Pick-your-own strawberries, farm shop | about 30 minutes |
+| [Hahndorf Lavender Estate](https://hahndorflavender.com.au/) | Paechtown, Adelaide Hills | Pick a lavender bunch, farm animals, coffee van | about 30 minutes |
+| [At Lenswood](https://atlenswood.com.au/) | Lenswood, Adelaide Hills | Pick-your-own apples and cherries, farm cafe | about 45 to 50 minutes |
+| [Lyndoch Lavender Farm](https://lyndochlavenderfarm.com.au/) | Lyndoch, Barossa Valley | Lavender farm, shop and cafe, guided tour | about 1 hour |
+| [Charleston Farm](https://www.charlestonfarm.com.au/) | Charleston, Adelaide Hills | Pick-your-own flowers, seasonal sessions | about 45 minutes |
+| [Buckley Estate](https://buckleyestate.com.au/) | Onkaparinga Hills | Alpacas, wine tasting, farm shop, farm stay | about 30 minutes |
+
+**Beerenberg Farm** at Hahndorf has pick-your-own strawberries and a farm shop. Its own site shows the strawberry patch's status day by day and advises checking on the day you plan to go, as the patch is sometimes picked out. A picking price and set season dates are not published on the pages we read.
+
+**Hahndorf Lavender Estate** at Paechtown lets you pick a bunch of lavender (scissors supplied), walk the fields and meet Highland cows, alpacas and miniature goats and sheep, with a coffee van and retail marquee. It is open daily in the bloom season, roughly mid December to mid January, but its own page carries some conflicting dates, so confirm the dates and any entry price on its site before you go. It has wheelchair-accessible toilets.
+
+**At Lenswood** in the Adelaide Hills is a pick-your-own orchard: apples (eight varieties, no booking needed) in the apple season, and cherries at a separate Birdwood orchard from December. Seasons change and the apple season ends, so check its site for what is open on the day. Daily hours and prices are not published.
+
+**Lyndoch Lavender Farm** in the Barossa Valley is a working lavender farm with a shop and cafe. The shop and farm are open seven days 10am to 4.30pm, with the cafe open daily September to December and weekends January to August. Entry is free; a guided tour needs a booking, with the tour price not published online.
+
+**Charleston Farm** in the Adelaide Hills is a pick-your-own flower farm running seasonal sessions (standard picking plus "Snip and Sip" and other events), booked online, with dates that depend on the blooms and weather. Session prices and a precise address are not published on the page we read.
+
+**Buckley Estate** at Onkaparinga Hills, south of Adelaide, has alpacas, wine tasting, a farm shop and two on-site bed-and-breakfasts. Opening hours and prices are not published on its homepage, so check its booking and contact pages before you go.
+
+Any paid placement or affiliate link will be labelled where it appears. We do not call a farm the "best" in a region without saying how we compared.
+
+## Getting there from Adelaide
+
+From Adelaide, the Adelaide Hills farms above are about half an hour to an hour away and make an easy day trip, with the Barossa a little further. Drive times on this page are approximate and one way, so confirm them with a current maps service and allow extra for country roads and stops.
+
+## Family day visits and what to look for
+
+The pick-your-own farms (Beerenberg, At Lenswood, Charleston) and Hahndorf Lavender Estate, with its farm animals, suit a family day out. Look at what each farm's own page names for the day you are going, since activities and age rules vary, and check whether picking is open that week.
+
+We describe a specific access feature only where a farm has confirmed it, so please check the farm's own page and contact the farm about any specific requirement.
+
+## Farm stays and short breaks
+
+Buckley Estate offers bed-and-breakfast accommodation on the farm south of Adelaide, booked directly. We will add more South Australian farm stays here as each is checked.
+
+## Seasonal planning
+
+Picking is seasonal: strawberries at Beerenberg through the warmer months, apples and cherries at At Lenswood in their seasons, and lavender at Hahndorf at its best in the bloom season around mid December to mid January. Because seasons and patches change week to week, check each farm's own page before you travel.
+
+## Frequently asked questions
+
+**When is the best time for farm visits in South Australia?**
+It depends on the activity: berries, cherries and lavender suit late spring and summer. Check each farm's own page for its season, as picking can open and close within weeks.
+
+**Can I visit a South Australian farm as a day trip from Adelaide?**
+Yes. The Adelaide Hills farms above are about half an hour to an hour away; confirm the one-way drive, as times are approximate.
+
+**Are the farms suitable for young children?**
+Several list family activities, but features and age rules vary. Read the farm's own page and contact the farm about your group.
+
+**Do I need to book in advance?**
+Often yes, especially for flower-picking sessions and guided tours. Booking rules are on each farm's own page.
+
+## Next step
+
+This South Australia guide names a first set of real farms, each linking to its own website, and we will add more as they are checked. South Australian farms are not yet bookable on Visit My Farm, which is working to add bookable farm listings.</script>
+    <div class="body"></div>
+    <a class="totop" href="#top">Back to top</a>
+  </article>
+
+  <article class="page" id="vmf-006">
+    <div class="brief">
+      <span class="pill">VMF-006</span><span class="pill">State hub</span><span class="pill alt">Destination discovery</span>
+      <dl>
+        <dt>URL</dt><dd><code>/regions/wa</code></dd>
+        <dt>Primary keyword</dt><dd class="kw">farm visits western australia</dd>
+        <dt>Word target</dt><dd>1100</dd>
+        <dt>SEO title</dt><dd>Farm Visits and Farm Stays in Western Australia</dd>
+        <dt>Meta</dt><dd>Discover farm visits across Western Australia, from the Perth Hills and Swan Valley to the South West near Nannup: cider, animals, alpacas and lavender, then check each farm's own site.</dd>
+        <dt>Primary CTA</dt><dd>Find a farm to visit</dd>
+      </dl>
+    </div>
+    <script type="text/markdown"># Farm Visits and Farm Stays in Western Australia
+
+> Editorial guide, checked 26 December 2026. The farms named below are real, independent businesses, each linked to its own website, with details checked on that site on the date shown. They are not yet bookable on Visit My Farm, so please confirm opening days and prices and book directly with each farm. Drive times are approximate and one way.
+
+## A quick look at Western Australia and who it suits
+
+The farms you can visit in Western Australia run from the Perth Hills and Swan Valley close to the city out to the forest country around Nannup in the South West: a cider orchard, an animal farm, an alpaca farm, a lavender farm and an organic chestnut farm. The farms below are a first set we have checked, and we will add more as each is researched.
+
+This page suits families after a hands-on day, couples and friends after a day in the country, and anyone who wants to buy direct from growers.
+
+## Farms you can visit in Western Australia
+
+Every farm below was checked on its own website on 26 December 2026. Confirm opening days and prices with the farm before you travel, because they change through the season.
+
+| Farm | Where | What you can do | Approx one-way drive from Perth |
+|---|---|---|---|
+| [Core Cider House](https://www.corecider.com.au/) | Pickering Brook, Perth Hills | Cider garden, orchard bistro, fruit-picking tours | about 40 minutes |
+| [Swan Valley Cuddly Animal Farm](https://www.cuddlyanimalfarm.com.au/) | Henley Brook, Swan Valley | Hands-on animal farm, bottle feeding, cafe | about 30 minutes |
+| [Banksia Park Alpacas](https://banksiaparkalpacas.com.au/) | Hopeland, Peel region | Alpaca farm visits by appointment | about 1 hour |
+| [Nannup Lavender Farm](https://www.nannuplavenderfarm.com/) | Carlotta, near Nannup, South West | Lavender farm, cafe and shop, stays | about 3 to 3.5 hours |
+| [Chestnut Brae](https://chestnutbrae.com.au/) | Carlotta, near Nannup, South West | Organic chestnut farm, tours, farm stay | about 3 to 3.5 hours |
+
+**Core Cider House** at Pickering Brook in the Perth Hills has a cider garden (walk-in), an orchard bistro (book), cider made on site, and guided orchard fruit-picking tours. It is open Wednesday, Thursday, Saturday and Sunday 11am to 4pm, and Friday 11am to 9pm. Fruit-picking tour dates are released separately, so check its site for sessions; prices are not published.
+
+**Swan Valley Cuddly Animal Farm** at Henley Brook is a hands-on animal farm with bottle feeding of baby goats and lambs, feed for guinea pigs and rabbits, kangaroos on site and a cafe. Its own site lists hours of 9.30am to 4pm, seven days, closed Christmas Day; the admission-price page was not readable when we checked, so confirm the price and that it is open on the day directly with the farm.
+
+**Banksia Park Alpacas** at Hopeland, about an hour south of Perth, offers farm visits by appointment, with booking phone numbers on its own site. Set opening days and any visit fee are not published, as visits are arranged by appointment.
+
+**Nannup Lavender Farm** at Carlotta in the South West has a cafe and farm shop, a bookable Lavender Experience talk and tasting, and lavender to pick in the bloom season (the farm says December and January). It is open Thursday to Sunday 10am to 4pm, with extra days in school holidays and a cafe closure in February and March. Entry and experience prices are not published online, so check before you go. It also offers overnight stays.
+
+**Chestnut Brae** near Nannup is a certified organic chestnut farm with farm tours, chestnut picking and a self-contained farm-stay cottage. Its own site is open every day except Tuesday, 10am to 4pm, but it carried an out-of-date notice about tours being on hold, so confirm current tour availability directly before you travel. Tour and stay prices are not published.
+
+Any paid placement or affiliate link will be labelled where it appears. We do not call a farm the "best" in a region without saying how we compared.
+
+## Getting there from Perth
+
+From Perth, Core Cider House in the Perth Hills and the Swan Valley animal farm are about half an hour to forty minutes away and make an easy day trip, and Banksia Park Alpacas is about an hour south. The Nannup farms in the South West are around three hours or more and suit an overnight trip. Drive times on this page are approximate and one way, so confirm them with a current maps service.
+
+## Family day visits and what to look for
+
+Swan Valley Cuddly Animal Farm is built around hands-on animal contact, and Core Cider House runs orchard fruit-picking tours in season. Look at what each farm's own page names for the day you are going, since activities and age rules vary.
+
+We describe a specific access feature only where a farm has confirmed it, so please check the farm's own page and contact the farm about any specific requirement.
+
+## Farm stays and short breaks
+
+In the South West, Nannup Lavender Farm offers overnight stays (a campground, a vintage van and a cottage) and Chestnut Brae has a self-contained farm-stay cottage, both booked directly with the farm. We will add more Western Australian farm stays here as each is checked.
+
+## Seasonal planning
+
+Lavender at Nannup is in flower in December and January, and the cafe there closes in February and March. Orchard fruit-picking at Core Cider is seasonal, with dates released through the year. Chestnuts are an autumn crop. Because seasons change, check each farm's own page before you travel.
+
+## Frequently asked questions
+
+**When is the best time for farm visits in Western Australia?**
+It depends on the activity: lavender suits December and January, orchard picking is seasonal, and the animal farm is open much of the year. Check each farm's own page for its season.
+
+**Can I visit a Western Australian farm as a day trip from Perth?**
+Yes, for the Perth Hills, Swan Valley and Peel farms above. The South West farms near Nannup are around three hours or more and suit an overnight stay. Confirm the one-way drive, as times are approximate.
+
+**Are the farms suitable for young children?**
+Several list family activities, but features and age rules vary. Read the farm's own page and contact the farm about your group.
+
+**Do I need to book in advance?**
+Often yes. Banksia Park Alpacas is by appointment, the orchard bistro and fruit-picking tours are booked, and stays need booking. Booking rules are on each farm's own page.
+
+## Next step
+
+This Western Australia guide names a first set of real farms, each linking to its own website, and we will add more as they are checked. Western Australian farms are not yet bookable on Visit My Farm, which is working to add bookable farm listings.</script>
+    <div class="body"></div>
+    <a class="totop" href="#top">Back to top</a>
+  </article>
+
+  <article class="page" id="vmf-007">
+    <div class="brief">
+      <span class="pill">VMF-007</span><span class="pill">State hub</span><span class="pill alt">Destination discovery</span>
+      <dl>
+        <dt>URL</dt><dd><code>/regions/tas</code></dd>
+        <dt>Primary keyword</dt><dd class="kw">farm visits tasmania</dd>
+        <dt>Word target</dt><dd>1100</dd>
+        <dt>SEO title</dt><dd>Farm Visits and Farm Stays in Tasmania</dd>
+        <dt>Meta</dt><dd>Find farm visits across Tasmania, near Hobart and Launceston: a lavender estate, cheese dairies, an apple shed and an alpaca farm, then check each farm's own site.</dd>
+        <dt>Primary CTA</dt><dd>Find a farm to visit</dd>
+      </dl>
+    </div>
+    <script type="text/markdown"># Farm Visits and Farm Stays in Tasmania
+
+> Editorial guide, checked 26 December 2026. The farms named below are real, independent businesses, each linked to its own website, with details checked on that site on the date shown. They are not yet bookable on Visit My Farm, so please confirm opening days and prices and book directly with each farm. Drive times are approximate and one way.
+
+## A quick look at Tasmania and who it suits
+
+Tasmania packs a lot into short drives: a lavender estate near Launceston and a cheese dairy further out in the north-east, an apple shed in the Huon Valley and a sheep cheesery south of Hobart, and an alpaca farm near Hobart. The farms below are a first set we have checked, and we will add more as each is researched.
+
+This page suits families after a hands-on day, couples and friends after a day in the country, and anyone who wants to buy direct from growers.
+
+## Farms you can visit in Tasmania
+
+Every farm below was checked on its own website on 26 December 2026. Confirm opening days and prices with the farm before you travel, because they change through the season.
+
+| Farm | Where | What you can do | Approx one-way drive |
+|---|---|---|---|
+| [Bridestowe Lavender Estate](https://bridestowelavender.com.au/) | Nabowla, north-east | Walk the lavender rows, farm tour, cafe | about 45 minutes from Launceston |
+| [Willie Smith's Apple Shed](https://www.williesmiths.com.au/) | Grove, Huon Valley | Apple museum, cider and restaurant, markets | about 25 minutes from Hobart |
+| [Pyengana Dairy](https://pyenganadairy.com.au/) | Pyengana, north-east | Watch cheesemaking, tastings, cafe, playground | about 2 to 2.5 hours from Launceston |
+| [Toffeemont Alpacas](https://www.toffeemontalpacas.com/) | Orielton, south-east | Guided alpaca tours, farm stay | about 30 minutes from Hobart |
+| [Grandvewe Cheeses](https://grandvewe.com.au/) | Birchs Bay, south | Sheep cheese and spirit tastings, classes | about 40 minutes from Hobart |
+
+**Bridestowe Lavender Estate** at Nabowla is open daily 9am to 5pm (closed Christmas Day), with lavender rows to walk, a year-round farm tour of lavender-oil production, a shop and the Woodcroft Cafe. Its own site charges $20 per person in December and January and free entry February to November. The flowers usually peak from mid December to mid January, which the farm notes it cannot guarantee.
+
+**Willie Smith's Apple Shed** at Grove in the Huon Valley is a cider, restaurant and apple-museum venue (not a pick-your-own orchard). It is open daily from 10am, with a self-guided Apple Museum, a Saturday makers' market and live music, and closes on Christmas Day. Menu prices are on a separate menu, so check its site.
+
+**Pyengana Dairy** in the north-east has a farmgate cafe where you can watch cheesemakers at work through a window, taste its cheddars and blue cheese, eat on the deck and let children use the playground. It is open daily 9am to 3pm (with cheese sales and a limited food menu on Mondays and Tuesdays), closed Christmas Day.
+
+**Toffeemont Alpacas** at Orielton, south-east of Hobart, runs guided farm tours daily (10am, 1pm and 3pm from September to March; 10am and 1pm April to August) where you meet and feed the alpacas, and it has a farm-stay "Paca Pod". Tours on its own site are $50 for adults, $25 for children 2 to 16, under twos free, $40 for seniors, and a family pass of $135. Its exact street address is listed only on third-party sites, so confirm it when you book.
+
+**Grandvewe Cheeses** at Birchs Bay, south of Hobart, is a sheep-milk cheesery offering cheese and spirit tastings, a cheese-and-distillery tour and cheese-making and butter classes. Prices on its own site range from a $30 hosted tasting teaser to a $185 behind-the-scenes tour. It takes bookings rather than listing set opening hours, so book on its site.
+
+Any paid placement or affiliate link will be labelled where it appears. We do not call a farm the "best" in a region without saying how we compared.
+
+## Getting there from Hobart or Launceston
+
+In the south, Willie Smith's, Toffeemont and Grandvewe are all within about three-quarters of an hour of Hobart. In the north, Bridestowe is about forty-five minutes from Launceston, while Pyengana in the north-east is a longer drive of around two hours or more. Drive times on this page are approximate and one way, so confirm them with a current maps service.
+
+## Family day visits and what to look for
+
+Toffeemont Alpacas, with its guided tours and feeding, and Pyengana Dairy, with its cheesemaking window and playground, suit a family day out. Look at what each farm's own page names for the day you are going, since activities and age rules vary.
+
+We describe a specific access feature only where a farm has confirmed it, so please check the farm's own page and contact the farm about any specific requirement.
+
+## Farm stays and short breaks
+
+Toffeemont Alpacas offers a farm-stay "Paca Pod" near Hobart, booked directly with the farm. We will add more Tasmanian farm stays here as each is checked.
+
+## Seasonal planning
+
+Lavender at Bridestowe is at its best from mid December to mid January, when an entry fee applies; the rest of the year entry is free. The cheese dairies, the apple shed and the alpaca farm are open much of the year. Because seasons and opening days change, check each farm's own page before you travel.
+
+## Frequently asked questions
+
+**When is the best time for farm visits in Tasmania?**
+It depends on the activity: lavender at Bridestowe suits mid December to mid January, while the cheese dairies, apple shed and alpaca farm are open much of the year. Check each farm's own page for its season.
+
+**Can I visit a Tasmanian farm as a day trip?**
+Yes. Several farms above are within about half an hour to three-quarters of an hour of Hobart, and Bridestowe is about forty-five minutes from Launceston. Confirm the one-way drive, as times are approximate.
+
+**Are the farms suitable for young children?**
+Several list family activities, but features and age rules vary. Read the farm's own page and contact the farm about your group.
+
+**Do I need to book in advance?**
+Often yes, especially for alpaca tours and the cheese-making and tasting experiences. Booking rules are on each farm's own page.
+
+## Next step
+
+This Tasmania guide names a first set of real farms, each linking to its own website, and we will add more as they are checked. Tasmanian farms are not yet bookable on Visit My Farm, which is working to add bookable farm listings.</script>
+    <div class="body"></div>
+    <a class="totop" href="#top">Back to top</a>
+  </article>
+
+  <article class="page" id="vmf-008">
+    <div class="brief">
+      <span class="pill">VMF-008</span><span class="pill">City hub</span><span class="pill alt">Destination discovery</span>
+      <dl>
+        <dt>URL</dt><dd><code>/from/sydney</code></dd>
+        <dt>Primary keyword</dt><dd class="kw">farm visits near sydney</dd>
+        <dt>Word target</dt><dd>2000</dd>
+        <dt>SEO title</dt><dd>Farm Visits and Country Escapes from Sydney</dd>
+        <dt>Meta</dt><dd>Discover farm visits and country escapes from Sydney. Compare destinations by approximate drive time and choose a day trip or overnight stay.</dd>
+        <dt>Primary CTA</dt><dd>Find a farm to visit</dd>
+      </dl>
+    </div>
+    <script type="text/markdown"># Farm Visits and Country Escapes from Sydney
+
+> Editorial guide, checked 26 December 2026. The regions and farms below are real and independent, and each regional guide links to farms on their own websites. They are not yet bookable on Visit My Farm. Confirm opening days, prices and what is on offer with each farm before you travel.
+
+## Quick answer and who this guide suits
+
+If you live in Sydney and want to meet animals, pick fruit, or wake up to a paddock view, this guide helps you choose where to go and how long to stay. Some farm visits make a short outing on a free morning. Others suit a full day with a packed lunch. A few are worth an overnight or weekend escape, where the drive can be part of the appeal and you can slow right down.
+
+This guide is for anyone planning a trip from Sydney: parents with young children, people hosting overseas friends, and anyone who just wants a quiet day in the country. We group options by approximate driving time, then by the kind of trip they suit. Every drive time below is approximate and one way. Always check the exact time and the farm's opening details before you set out, because both change with season, roadworks and traffic.
+
+## Compare directions by approximate drive band
+
+The three regions below are the closest of the farm regions in this guide to Sydney, each within about two and a half hours one way (the Hawkesbury about 1 to 1.5 hours, the Southern Highlands about 1.5 hours and the Hunter Valley about 2 to 2.5 hours), each with its own guide that links to real farms. Drive bands are approximate and one way, and depend on where in Sydney you start and exactly where in the region you are headed. As a rough rule, about 3 to 4 hours one way is an outer ceiling for a short break, not a default for a day trip.
+
+| Region | Approximate one-way drive from Sydney | Known for | Day trip or stay |
+|---|---|---|---|
+| [Hawkesbury](/regions/nsw/hawkesbury) | about 1 to 1.5 hours | Pick-your-own orchards at Bilpin, a cider orchard with farm animals, and a community working garden near Richmond | Day trip |
+| [Southern Highlands](/regions/nsw/southern-highlands) | about 1.5 hours | Regenerative farms and a honey-farm apiary | Day trip, several booked tours |
+| [Hunter Valley](/regions/nsw/hunter-valley) | about 2 to 2.5 hours | An alpaca farmstay, a heritage working farm, a lavender farm, and a meet-and-feed animal farm | Day trip or overnight stay |
+
+Open each region's guide for the real farms, what they offer and links to their own pages. For the state as a whole, see the [New South Wales regions hub](/regions/nsw).
+
+## Short-drive farm outings
+
+A short-drive outing is the easiest way to get a taste of the country without giving up a whole day. These trips suit a slow Saturday morning, an afternoon with the kids, or a first visit when you are not sure how everyone will cope with time in the car. You can be home for the usual dinner and bedtime, which matters a lot with young children or a tight schedule.
+
+The closest of these regions to Sydney is the Hawkesbury, about 1 to 1.5 hours one way, to the north-west, with pick-your-own orchards at Bilpin, a cider orchard you can walk among farm animals, and a community working garden near Richmond. On a short outing, arrive when the gates open, do the main activity, and still have the afternoon free.
+
+Before you commit, check two things for each farm: the real one-way drive on the day you plan to travel, and whether booking is required. Some farms run booked, timed sessions and others welcome walk-ins, so confirm on the farm's own page close to your dates.
+
+- Best for: first visits, young children, a half day
+- Look for: feeding sessions, a farm cafe, shade and seating
+- Check: the one-way drive for the day, booking rules, and opening days
+
+See the [Hawkesbury guide](/regions/nsw/hawkesbury) for its farms and their drive details.
+
+## Full-day farm outings
+
+A full-day outing gives you room for more than one activity and a proper lunch in the country. These trips suit school holidays, a birthday treat, or a day when you want the children to run until they are happily worn out. You leave after breakfast and return in the evening, so the drive can be a little longer than a short outing without the day feeling rushed.
+
+The Southern Highlands, south-west of Sydney, suits a full day: a beekeeping tour or an organic farm with a cooking school and cafe. Check the one-way drive with a current maps estimate. Many of these are booked sessions with set times, so check the daily schedule and build your plan around it rather than arriving and hoping.
+
+Pack for the weather and the paddocks. Closed shoes, sun protection, a hat and water make a difference, and a change of clothes for younger children is wise. If the farm has limited food on site, bring your own so a long day does not hinge on a single small cafe.
+
+Keep the drive honest. A full day does not mean you should drive to the far edge of what is comfortable and back in one go. If the only option you like sits near the 3 to 4 hour one-way ceiling, treat it as an overnight trip instead.
+
+- Best for: school holidays, older children, a full day out
+- Look for: timed tours, pick-your-own in season, picnic areas
+- Check: the one-way drive, activity times, and food on site
+
+See the [Southern Highlands guide](/regions/nsw/southern-highlands) for day-trip options.
+
+## Overnight and weekend escapes
+
+Some of the best country trips from Sydney are the ones where you stay the night. An overnight or weekend escape can turn the drive into part of the trip rather than a chore, and it lets you enjoy the quiet times on a farm: early morning animal rounds, a slow breakfast, and an evening with no traffic and a big sky. These trips suit couples, groups of friends, and families who want more than a few hours in the country.
+
+The Hunter Valley, to the north, is the natural overnight choice. Check the one-way drive with a current maps estimate. An alpaca farmstay at Broke takes overnight guests, alongside day farms and a heritage property. A stay can make the drive worthwhile, because you are not spending the whole day in the car.
+
+Farm stays vary a great deal. Some are working farms where you meet the animals up close. Others are more about comfort and views, with a cottage or cabin and space to switch off. Decide which you want before you book, and read the farm's own page carefully for what is included, what you need to bring, and whether meals are provided.
+
+- Best for: couples, groups, families wanting a slower pace
+- Look for: self-contained cabins or cottages, animal experiences, clear check-in details
+- Check: the one-way drive, what is included, minimum-night rules and the price on the farm's own page
+
+See the [Hunter Valley guide](/regions/nsw/hunter-valley) for farm-stay options.
+
+## Choose by audience and occasion
+
+Who you travel with shapes the right trip as much as the distance does. The guides below go deeper for common situations, with tips on timing, what to pack, and the kind of farm that tends to suit each group. Use them alongside this page to build a plan.
+
+- Travelling during the breaks: [School holiday farm trips from Sydney](/from/sydney/school-holiday-farm-trips) covers busy dates, booking ahead, and keeping energetic days manageable.
+- With young children: [Farm visits with kids](/from/sydney/farm-visits-with-kids) looks at short drives, feeding sessions, facilities and rest stops.
+- Hosting visitors from abroad: [Farm visits for overseas friends](/from/sydney/overseas-friends) suggests trips that show off the Australian countryside.
+- When family is in town: [Farm visits for visiting parents](/from/sydney/visiting-parents) focuses on gentle pacing and easy walking.
+- Three generations together: [A three-generation farm weekend](/from/sydney/three-generation-farm-weekend) helps you plan a trip that works for every age at once.
+- A proper break: [Weekend farm escapes from Sydney](/from/sydney/weekend-farm-escapes) is for when you want two days away rather than one.
+
+If you are not sure which fits, start with the trip length you can give, then match it to the group. A short outing is a low-risk choice for a first-time visitor, while a weekend suits people who want to settle in.
+
+## Practical booking and travel advice
+
+A few habits make country trips from Sydney run smoothly. Book ahead for weekends and school holidays, since popular farms run timed sessions that fill early. Confirm opening days too, because many farms close on set weekdays or during parts of the year.
+
+Check the real one-way drive for the day you travel, not a general estimate, and build in time for stops. Leave early to beat the traffic. Pack closed shoes, sun protection, water and snacks, and a change of clothes for children, and bring boots or spare shoes in case paddocks are muddy.
+
+Specific features such as parking, toilets, pram access or step-free paths differ by farm, so confirm them on the farm's own page or by contacting the farm before you book.
+
+## Frequently asked questions
+
+**Are these farms bookable on Visit My Farm?**
+Not yet. This is an editorial guide to real, independent farms. Each regional guide links to farms on their own websites, where you can check details and book. Visit My Farm is working to add bookable farm listings.
+
+**How far is too far for a day trip from Sydney?**
+About 3 to 4 hours one way is an outer ceiling for a short break, not a target. Of the regions here, the Hawkesbury (about 1 to 1.5 hours) and the Southern Highlands (about 1.5 hours) sit comfortably within day-trip range, while the Hunter Valley (about 2 to 2.5 hours) is generally better as an overnight if you want to see much of it.
+
+**Do I need to book, or can I just turn up?**
+It depends on the farm. Several run booked, timed sessions, while others welcome walk-ins. Check each farm's own page and book ahead when you can, especially during the breaks.
+
+**Are farm visits suitable for young children?**
+Many are well set up for children, with feeding sessions and space to run. Facilities and walking distances vary, so check each farm's own page for the detail that matters to your group, and see our [farm visits with kids](/from/sydney/farm-visits-with-kids) guide.
+
+**What should I bring?**
+Closed shoes, a hat, sun protection, water and snacks are a good start, plus a change of clothes for children and boots in wet weather. Check whether the farm sells food on site.
+
+## Next step
+
+Pick a direction by how far you want to drive, then open that region's guide for real farms and links to their own pages: the [Hawkesbury](/regions/nsw/hawkesbury) for day trips, the [Southern Highlands](/regions/nsw/southern-highlands) for booked farm experiences, or the [Hunter Valley](/regions/nsw/hunter-valley) for an overnight. Confirm the exact drive, opening days and any booking with each farm before you set out.</script>
+    <div class="body"></div>
+    <a class="totop" href="#top">Back to top</a>
+  </article>
+
+  <article class="page" id="vmf-016">
+    <div class="brief">
+      <span class="pill">VMF-016</span><span class="pill">Region hub</span><span class="pill alt">Destination discovery</span>
+      <dl>
+        <dt>URL</dt><dd><code>/regions/nsw/hunter-valley</code></dd>
+        <dt>Primary keyword</dt><dd class="kw">hunter valley farm visits</dd>
+        <dt>Word target</dt><dd>1260</dd>
+        <dt>SEO title</dt><dd>Hunter Valley Farm Visits and Farm Stays</dd>
+        <dt>Meta</dt><dd>Find checked Hunter Valley farm visits and farm stays, with day visits, hands-on experiences and travel tips from Sydney and Newcastle.</dd>
+        <dt>Primary CTA</dt><dd>Find a farm to visit</dd>
+      </dl>
+    </div>
+    <script type="text/markdown"># Farm Visits and Farm Stays in Hunter Valley
+
+> Editorial guide, checked 26 December 2026. The farms in the table below are real, independent businesses, each linked to its own website. They are not yet bookable on Visit My Farm. Opening days, prices and what is on offer change, and some experiences run only in season, so confirm directly with each farm before you travel.
+
+## A quick look at the region and what this page covers
+
+The Hunter Valley sits north of Sydney by car and is best known as Australia's oldest wine region, with vines first planted there in the 1820s (Destination NSW, checked 25 December 2026), but the same rolling country holds working farms, an alpaca farmstay, a heritage working farm and animal experiences that welcome visitors. This guide gathers real Hunter Valley farms that offer visits or stays, with a link to each one's own page so you can check the current detail. Drive times are approximate and one way, and depend on where in Sydney you start.
+
+## Real farms that welcome visitors
+
+Each farm below was checked on its own website by 26 December 2026, except where a row notes that the farm's own site could not be read or a detail could not be reproduced. Where a fact is not published on the farm's page, we say so rather than guess.
+
+| Farm | Near | Visit type | Approx one-way drive from Sydney | What they offer |
+|------|------|------------|----------------------------------|-----------------|
+| [Starline Alpacas](https://www.starlinealpacas.com.au/) | Broke | Day visit and farm stay | About 2 hours | Self-contained cottage farm stay on a working alpaca farm, plus a day-visit alpaca encounter and feeding; two-night minimum, no pets |
+| [Hunter Lavender Farm](https://hunterlavenderfarm.com.au/) | Broke | Day visit (seasonal) | About 2 hours | A distillation demonstration and honey tastings are included with farm entry, and the lavender field walk is a featured experience, so check whether it is included; its page lists a season of 5 December 2026 to 3 January 2027, so confirm current dates |
+| [Tocal Homestead](https://www.tocal.com.au/) | Paterson | Day visit | About 2 hours | A heritage site and working farm; its open-day page lists self-guided audio tours (about 2 hours) on the fourth Sunday of each month, February to November, 10am to 3pm, with admission $15 adult, $10 concession and $2 for children (under 2 free). Guided tours on other days are booked separately, from $40. Checked 26 December 2026 |
+| [Hunter Valley Resort and Farm](https://www.huntervalley.com.au/) | Pokolbin | Day visit | About 2 hours (the farm states just two hours from Sydney) | Meet-and-feed farm animals at its Pokolbin farm; its own page also lists horse riding with independent on-site operators |
+
+Most of these farms do not publish set prices on their own pages; Tocal Homestead is the exception, listing its admission above. Confirm the cost, opening days and whether booking is required with each farm before you go, since these can change.
+
+Little Valley Farm at Laguna has its own website, checked 26 December 2026. It runs an Introduction to Alpacas workshop and offers an off-grid farm stay, the Summerhouse, on its working alpaca farm; the Summerhouse is adults only, with no children or infants. We add a farm to this guide once it has its own website we can link to.
+
+## Day visits and hands-on experiences
+
+If you want a few hours rather than an overnight, the Hunter has real options. You can meet and feed animals at the Pokolbin farm, walk the lavender fields and watch a distillation demo in season at Broke, or join a Sunday open day at a historical working farm near Paterson. What runs on any given day varies, and some experiences are guided or booked sessions rather than open roaming, so check each farm's page for the day you plan to visit. Where a farm sets an age range or describes its paths and facilities, follow what it actually states rather than assuming a visit suits every age or ability.
+
+## Farm stays
+
+For an overnight, Starline Alpacas at Broke offers self-contained cottage accommodation across several cottages on a working alpaca farm (sleeping from two to eight, depending on the cottage), with a two-night minimum and no pets; nightly rates are on the farm's own booking page. Little Valley Farm at Laguna offers a two-bedroom stay, the Summerhouse, which sleeps four adults (a king bed and a queen) with an open-plan kitchen (gas oven and hob, dishwasher and fridge) and a bathroom with a shower, bath and separate toilet, and is adults only, with no children, infants or pets. Read each farm's own details and ask before booking. Checked 26 December 2026.
+
+## Seasonal notes
+
+Some Hunter farm experiences run only at certain times. Hunter Lavender Farm lists a summer season (its page shows 5 December 2026 to 3 January 2027, closed Christmas Eve, Christmas Day, New Year's Eve and New Year's Day), and Tocal's open days run on set Sundays across part of the year. Lavender bloom and any harvest or picking are weather dependent, so confirm the season and the exact dates close to your trip.
+
+## Getting here
+
+Plan on a car for the Hunter Valley. From central Sydney it is about a two-hour drive, one way: Pokolbin and the wine-country core are at the shorter end, with Broke and Paterson a little further, each about 2 hours. Times vary with your start point and traffic, so check a current maps estimate for your own route. Newcastle is the closest major city for many Hunter properties, about an hour east of the wine country; confirm the drive with a current maps estimate. See the [Sydney departure guide](/from/sydney) and the [New South Wales regions hub](/regions/nsw) for more.
+
+## Frequently asked questions
+
+**Are these farms bookable on Visit My Farm?**
+Not yet. This is an editorial guide to real, independent farms. Use each farm's own page, linked above, to check details and book. Visit My Farm is working to add bookable farm listings.
+
+**Do I need to book a Hunter Valley farm visit in advance?**
+It varies. Some farms require booking ahead or run booked, set-time sessions, while others have open days or walk-in hours. Check each farm's own page.
+
+**How far is the Hunter Valley from Sydney?**
+From central Sydney the Hunter Valley is about a two-hour drive, one way. It varies with where in the region you are headed and where you start, so confirm it with a current maps estimate.
+
+**Can I pick produce or see animals when I visit?**
+Animal feeding runs at the Pokolbin farm, and a day-visit alpaca encounter and feeding at Broke; feeding session times are not published, so check each farm's own page. Lavender and any seasonal activities depend on the time of year. Confirm on the farm's page close to your dates.
+
+Check each farm's own page, linked above, for current opening days, prices and booking. Visit My Farm is adding bookable farm listings; until then, this guide is here to help you plan.</script>
+    <div class="body"></div>
+    <a class="totop" href="#top">Back to top</a>
+  </article>
+
+  <article class="page" id="vmf-017">
+    <div class="brief">
+      <span class="pill">VMF-017</span><span class="pill">Region hub</span><span class="pill alt">Destination discovery</span>
+      <dl>
+        <dt>URL</dt><dd><code>/regions/nsw/hawkesbury</code></dd>
+        <dt>Primary keyword</dt><dd class="kw">hawkesbury farm visits</dd>
+        <dt>Word target</dt><dd>1260</dd>
+        <dt>SEO title</dt><dd>Farm Visits in Hawkesbury</dd>
+        <dt>Meta</dt><dd>Compare checked Hawkesbury farm visits, with day visits, hands-on experiences, seasonal picking and travel from Sydney.</dd>
+        <dt>Primary CTA</dt><dd>Find a farm to visit</dd>
+      </dl>
+    </div>
+    <script type="text/markdown"># Farm Visits in Hawkesbury
+
+> Editorial guide, checked 26 December 2026. The farms in the table below are real, independent businesses, each linked to its own website. They are not yet bookable on Visit My Farm. Several are seasonal pick-your-own orchards, and opening days and prices change, so confirm directly with each farm before you travel.
+
+## A quick look at the region and what this page covers
+
+The Hawkesbury is rural country on the north-west edge of Sydney, close to the Windsor and Richmond area, with the Bilpin orchards and Wisemans Ferry a little further out. The Hawkesbury sits roughly 65 km north-west of the Sydney city centre (Hawkesbury City Council; Wikipedia, checked 25 December 2026). That closeness makes it one of the easier farm areas to reach for a day: Richmond is about an hour from central Sydney, with Bilpin and the Wisemans Ferry farms about 1 to 1.5 hours, one way. This guide gathers real Hawkesbury farms that welcome visitors, with a link to each one's own page so you can check current detail. Drive times are approximate and one way.
+
+## Real farms that welcome visitors
+
+Each farm below was checked on its own website by 26 December 2026, except where a row notes that the farm's own site could not be read or a detail could not be reproduced. Many are seasonal, so confirm the crop, open days and prices on the farm's page close to your visit.
+
+| Farm | Near | Visit type | What they offer | Season and notes |
+|------|------|------------|-----------------|------------------|
+| [Bilpin Fruit Bowl](https://bilpinfruitbowl.com.au) | Bilpin | Day visit, pick-your-own | Seasonal pick-your-own fruit, plus a cafe and shop with pies, jams and cider | Cafe and shop open 7 days, 8am to 5pm; picking 10am to 3pm when fruit is available; advance booking essential (two-hour sessions, limited to 200 people) |
+| [Bilpin Cider Co](https://www.bilpincider.com) | Bilpin | Day visit | A 10-acre property with grounds open to walk among donkeys, sheep, alpacas, goats and chickens, plus a kiosk, kitchen and cellar door | Open Monday to Friday 10am to 4pm, and weekends and public holidays 10am to 5pm; a cider orchard with animals, not pick-your-own |
+| [Secret Garden Community Hub](https://secretgarden.org.au) | Richmond | Day visit | A 15-acre working garden with farm animals, a nursery, farm shop, cafe and playground, run by North West Disability Services on the Western Sydney University campus | Garden open Monday to Saturday 9am to 4pm, cafe Tuesday to Saturday 10am to 3pm; free parking, no published entry fee; hours change in school holidays |
+| [Watkins Family Farm](https://watkinsfamilyfarm.com.au) | Laughtondale (via Wisemans Ferry) | Day visit, pick-your-own | Pick-your-own citrus, a fruit stall, and patting and feeding sheep and chickens (and watching the lambs); bring a picnic | Open weekends in its fruit season; its page shows the season has finished and looks ahead to June 2027 |
+| [Ford's Farm](https://fordsfarm.com.au) | Laughtondale (via Wisemans Ferry) | Day visit, pick-your-own | Pick-your-own citrus (mandarins, limes, lemons and oranges), and a small picnic area; the farm's page says its last sheep have now passed away, so it no longer offers animal feeding | Season commencing late May or early June; $20 per standard car plus fruit by the kilo |
+
+Ford's Farm lists entry at $20 per standard car plus fruit by the kilo (around $5 a kilo for citrus, with cumquats at $12 a kilo) on its own page, checked 26 December 2026. The Secret Garden is open to everyone with free parking and publishes no entry fee, and the other farms do not publish a set admission, so confirm the cost with each farm before you go.
+
+We add a farm to this guide once it has its own website we can link to.
+
+## Day visits and pick-your-own
+
+The Hawkesbury is close to Sydney (Richmond about an hour, Bilpin and Wisemans Ferry about 1 to 1.5 hours, one way) and leans towards orchards and animals. At Bilpin you can pick fruit in season and walk a cider orchard among donkeys, sheep and alpacas. Near Richmond, the Secret Garden is a working garden with farm animals, a cafe and a playground, open Monday to Saturday. Out towards Wisemans Ferry, Watkins Family Farm and Ford's Farm run citrus pick-your-own, and Watkins also has sheep to feed, while Ford's says its last sheep have now passed away; Ford's season starts late May or early June, and Watkins opens weekends in its fruit season, next from June 2027. Pick-your-own is seasonal and weather dependent, and some farms run booked sessions, so confirm the crop and open days on each farm's page close to your visit. Where a farm states facilities or access, follow what it actually says rather than assuming a visit suits every age or ability.
+
+## Farm stays
+
+The farms we have verified in the Hawkesbury are day visits. For an overnight near Sydney, the Hunter Valley guide has farm-stay options.
+
+## Seasonal notes
+
+The Hawkesbury's orchards follow the seasons. Bilpin Fruit Bowl does not publish fixed picking months and requires advance booking (two-hour sessions, limited to 200 people), while Ford's Farm runs from late May or early June (Watkins opens weekends, next season from June 2027). Crops vary year to year with the weather, so confirm the crop and open dates on each farm's page before you travel.
+
+## Getting here
+
+Plan on a car for the Hawkesbury. The one-way distance and drive time vary with your start point and destination, and Bilpin on the Bells Line of Road and the Wisemans Ferry farms have some winding roads, so check a current maps estimate for your route. As a guide, one way from central Sydney: Richmond about an hour, Bilpin about 1 hour 15 minutes to 1 hour 30 minutes, and the Wisemans Ferry farms about 1 to 1.5 hours. See the [Sydney departure guide](/from/sydney) and the [New South Wales regions hub](/regions/nsw) for more.
+
+## Frequently asked questions
+
+**Are these farms bookable on Visit My Farm?**
+Not yet. This is an editorial guide to real, independent farms. Use each farm's own page, linked above, to check details and book. Visit My Farm is working to add bookable farm listings.
+
+**Do I need to book a Hawkesbury farm visit in advance?**
+It varies. Some farms run booked sessions and others welcome walk-ins. Several orchards are seasonal, so check each farm's own page before you go.
+
+**How far is the Hawkesbury from Sydney?**
+One way from central Sydney, allow about an hour to Richmond and about 1 to 1.5 hours to Bilpin or the Wisemans Ferry farms. It varies with your start point and destination, so confirm it with a current maps estimate.
+
+**Can I pick produce when I visit?**
+Yes, in season. Bilpin Fruit Bowl picks when fruit is available and requires advance booking, and Ford's Farm runs from late May or early June, while Watkins opens weekends, next from June 2027. Confirm the crop and dates on each farm's page close to your visit.
+
+Check each farm's own page, linked above, for current opening days, prices and booking. Visit My Farm is adding bookable farm listings; until then, this guide is here to help you plan.</script>
+    <div class="body"></div>
+    <a class="totop" href="#top">Back to top</a>
+  </article>
+
+  <article class="page" id="vmf-018">
+    <div class="brief">
+      <span class="pill">VMF-018</span><span class="pill">Region hub</span><span class="pill alt">Destination discovery</span>
+      <dl>
+        <dt>URL</dt><dd><code>/regions/nsw/southern-highlands</code></dd>
+        <dt>Primary keyword</dt><dd class="kw">southern highlands farm visits</dd>
+        <dt>Word target</dt><dd>1260</dd>
+        <dt>SEO title</dt><dd>Farm Visits in Southern Highlands</dd>
+        <dt>Meta</dt><dd>Compare checked Southern Highlands farm visits, with day visits, hands-on experiences and travel tips from Sydney.</dd>
+        <dt>Primary CTA</dt><dd>Find a farm to visit</dd>
+      </dl>
+    </div>
+    <script type="text/markdown"># Farm Visits in Southern Highlands
+
+> Editorial guide, checked 26 December 2026. The farms in the table below are real, independent businesses, each linked to its own website, except where a row says otherwise. They are not yet bookable on Visit My Farm. Opening days, prices and what is on offer change, and several tours are booked or seasonal, so confirm directly with each farm before you travel.
+
+## A quick look at the region and what this page covers
+
+The Southern Highlands lies south-west of Sydney by car, a cooler-climate region of rolling paddocks, regenerative farms and an apiary that welcome visitors. It sits about 110 km south-west of Sydney, at roughly 500 to 900 metres (Wikipedia, Southern Highlands, checked 25 December 2026). This guide gathers real Southern Highlands farms that offer visits, with a link to each one's own page so you can check the current detail. Drive times are approximate and one way, and depend on where in Sydney you start.
+
+## Real farms that welcome visitors
+
+Each farm below was checked on its own website by 26 December 2026, except where a row notes that the farm's own site could not be read or a detail could not be reproduced. Where a fact is not published on the farm's page, we say so rather than guess.
+
+| Farm | Near | Visit type | What they offer | Cost (as listed; check status noted per row) |
+|------|------|------------|-----------------|---------------------------------------|
+| [Burradoo Park Farm](https://burradooparkfarm.com/) | Burradoo | Day visit | Regenerative working farm to wander, booked immersive tours, workshops, display animals, a kitchen garden, and an on-site bakery and cafe | Entry is free; on weekends and public holidays a free General Admission ticket is required and must be pre-booked, and the farm states that guests arriving after 8:30am need one; paid activities are booked online, with prices not shown on the page |
+| [Bowral Honey Farm](https://www.bowralhoneyfarm.com/) | Bowral (Retford Park) | Day visit | Beekeeping and honey tours at a working apiary, plus a weekend honey shop | Guided tours at a working apiary, with the farm's site listing tours every Saturday at 11am and extra sessions on long weekends; booking required online; the honey shop is open every weekend 10am to 4pm. Tour prices start at $42 for the one-hour veil tour and run to $140, with no separate child rate shown; confirm current figures when booking. Checked 26 December 2026 |
+| [Moonacres](https://moonacres.com.au/) | Robertson | Day visit, booked classes | An organic farm near Robertson, with the Moonacres Kitchen restaurant at Robertson and a cooking school and the Hearth cafe at Bowral | Cooking classes and the Moonacres Farm Tour are booked through the farm's own site; the tour meets at Moonacres Cafe (depart 9.45am, return 11.45am) by enquiry, and the site publishes no tour price, so check the booking catalogue for current class prices. Checked 26 December 2026 |
+| [Mussett Holdings](https://mussettholdings.com.au/pages/farm-tours) | Colo Vale | Day visit, booking essential | A roughly 90-minute hands-on tour of an off-grid working farm: tasting raw honey, walking the chemical-free market garden, labelling and packing eggs, seeing how mushrooms grow, and meeting the animals (chickens, Maremma dogs, goats and Jersey cows) | Not shown on the farm's tour page (prices sit in its Rezdy booking system); confirm when booking. The farm states there are no toilets on site (only trees). Checked 26 December 2026 |
+
+Moonacres lists its cooking classes on its own booking catalogue and takes farm-tour bookings by enquiry, with no tour price published on its tour page (Moonacres checked 26 December 2026). Bowral Honey Farm lists its tour prices on its own site, from $42 for the one-hour veil tour up to $140, with no separate child rate shown; Mussett Holdings does not publish a tour price. Confirm the current figure with each farm before you rely on it. Checked 26 December 2026.
+
+## Day visits and hands-on experiences
+
+The Highlands lean towards hands-on, booked experiences rather than big open attractions. You can take a beekeeping tour at Bowral (on selected days, booking required), wander Burradoo Park Farm, a regenerative farm with an on-site bakery and cafe, or join a guided tour of an off-grid farm at Colo Vale. Several of these are booked sessions with set times, and Burradoo asks for a free general admission ticket on weekends and public holidays, so check each farm's page for the day you plan to visit. Where a farm states an age range, path surface or facilities (Mussett Holdings, for example, notes there are no toilets on site), follow what it actually says rather than assuming a visit suits every age or ability.
+
+## Farm stays
+
+We add a farm stay to this guide once it has its own website we can link to. If an overnight is your priority, the Hunter Valley guide has farm-stay options.
+
+## Seasonal notes
+
+Some experiences here are seasonal, and the Highlands can be cold in winter, so a farm may run sheltered or indoor parts of a visit in winter. Confirm the season and the exact dates on each farm's page close to your trip.
+
+## Getting here
+
+Plan on a car for the Southern Highlands. One way from central Sydney it is about 1.5 hours: Colo Vale and Bowral nearer, Robertson a little further, so roughly 1 hour 15 minutes to 1 hour 45 minutes. Times vary with your start point and traffic, so check a current maps estimate for your route. See the [Sydney departure guide](/from/sydney) and the [New South Wales regions hub](/regions/nsw) for more.
+
+## Frequently asked questions
+
+**Are these farms bookable on Visit My Farm?**
+Not yet. This is an editorial guide to real, independent farms. Use each farm's own page, linked above, to check details and book. Visit My Farm is working to add bookable farm listings.
+
+**Do I need to book a Southern Highlands farm visit in advance?**
+Often yes. Several farms here run booked, set-time tours or classes, and Mussett Holdings states booking is essential. Burradoo Park Farm asks for a free, pre-booked General Admission ticket on weekends and public holidays, and states that guests arriving after 8:30am need one. Check each farm's own page.
+
+**How far is the Southern Highlands from Sydney?**
+One way from central Sydney, allow about 1.5 hours (Bowral and Colo Vale nearer, Robertson about 1 hour 45 minutes). It varies with where you start and where you are headed, so confirm it with a current maps estimate.
+
+**Can I meet animals or pick produce when I visit?**
+You can meet farm animals at Colo Vale, and Bowral's apiary runs honey tours on Saturdays at 11am, with extra sessions on long weekends and booking required. Any picking or seasonal activity depends on the time of year, so confirm on the farm's page.
+
+Check each farm's own page, linked above, for current opening days, prices and booking. Visit My Farm is adding bookable farm listings; until then, this guide is here to help you plan.</script>
+    <div class="body"></div>
+    <a class="totop" href="#top">Back to top</a>
+  </article>
+
+  <article class="page" id="vmf-053">
+    <div class="brief">
+      <span class="pill">VMF-053</span><span class="pill">Holiday guide</span><span class="pill alt">Trip planning</span>
+      <dl>
+        <dt>URL</dt><dd><code>/from/sydney/school-holiday-farm-trips</code></dd>
+        <dt>Primary keyword</dt><dd class="kw">where to go from sydney these school holidays</dd>
+        <dt>Word target</dt><dd>1830</dd>
+        <dt>SEO title</dt><dd>School Holiday Farm Trips from Sydney</dd>
+        <dt>Meta</dt><dd>Planning a farm trip from Sydney these school holidays? Compare checked day trips and short breaks, opening times, costs and facilities before you go.</dd>
+        <dt>Primary CTA</dt><dd>Find a farm to visit</dd>
+      </dl>
+    </div>
+    <script type="text/markdown"># School Holiday Farm Trips from Sydney: Day Trips and Short Breaks
+
+> Editorial guide, checked 26 December 2026. The farms named below are real, independent businesses; our regional guides link to each one's own website. They are not yet bookable on Visit My Farm. Holiday opening, prices and activities change, so confirm the exact dates with each farm before you travel.
+
+## Quick answer and verified holiday dates
+
+If you want to know where to go from Sydney these school holidays, you have two broad choices: a day trip, or an overnight farm stay. Both can work for families, and this guide separates them clearly so you can plan around your own drive limits and your children's ages.
+
+Before you lock in dates, check the official calendar. NSW school term dates, student-free days and public holidays are three different things, and they do not always line up. Easter in particular may or may not sit inside the April school holidays in any given year, so do not assume it does.
+
+Verified NSW public school dates for 2027, from the NSW Department of Education 2027 calendar, the page last updated 26 November 2026. The department publishes two sets of dates: an Eastern division, and a Western division that covers the state's far-western towns. The dates below are the Eastern division dates, which apply to the Sydney metropolitan area; if your school is in far-western NSW, check the Western division dates instead:
+
+- Summer school holidays (the current break): Friday 18 December 2026 to Wednesday 27 January 2027, from the NSW Department of Education 2026 and 2027 school calendars. Term 1 begins on Wednesday 3 February 2027 for most students, so confirm your own school's return date, since student-free days at the start of Term 1 can vary.
+- Term 1: Wednesday 3 February to Friday 9 April 2027.
+- Autumn (April) school holidays: Monday 12 April to Friday 23 April 2027.
+- Term 2: Thursday 29 April to Friday 2 July 2027.
+- Winter school holidays: Monday 5 July to Friday 16 July 2027.
+- Term 3: Tuesday 20 July to Friday 24 September 2027.
+- Spring school holidays: Monday 27 September to Friday 8 October 2027.
+- Term 4: Monday 11 October to Friday 17 December 2027.
+
+School development (student-free) days sit at the start of each term, and individual schools can vary some dates, so confirm your own school's days before you plan.
+
+Easter 2027 is not the same window as the April school holidays. From the NSW Government public holidays page, Easter 2027 falls on Good Friday 26 March, Easter Saturday 27 March, Easter Sunday 28 March and Easter Monday 29 March. Those dates sit inside Term 1 (3 February to 9 April), about two weeks before the autumn holidays begin on 12 April. Do not plan an Easter 2027 farm trip as though it lands in the school holidays, because in 2027 it does not. Other relevant 2027 public holidays are Anzac Day on Sunday 25 April with an additional public holiday on Monday 26 April, the King's Birthday on Monday 14 June, and Labour Day on Monday 4 October.
+
+Sources: NSW Department of Education, 2027 term dates, education.nsw.gov.au/schooling/calendars/2027; NSW Government, NSW public holidays, nsw.gov.au/about-nsw/public-holidays. Both re-checked against the official pages on 26 December 2026.
+
+## Compare holiday options
+
+These are real farms near Sydney, grouped by the kind of holiday trip they suit. Each farm's own page is linked from our regional guides, where you can check current detail. Holiday opening, prices and ages are set by each farm and change, so confirm them directly before you travel.
+
+| Farm | Region and approximate one-way drive | Day or stay | What makes it a holiday option |
+|---|---|---|---|
+| Secret Garden Community Hub, Richmond | Hawkesbury, about 1 hour | Day | Farm animals, a nursery, a cafe and a playground, open Monday to Saturday 9am to 4pm; hours change in school holidays, so check the venue's What's On before you go. |
+| Bilpin Fruit Bowl, Bilpin | Hawkesbury, about 1 hour 15 minutes to 1 hour 30 minutes | Day | Seasonal pick-your-own fruit and a cafe; the farm publishes no picking calendar and requires advance booking, so check the farm's booking page for what is pickable on your dates. |
+| Bilpin Cider Co, Bilpin | Hawkesbury, about 1 hour 15 minutes to 1 hour 30 minutes | Day | An orchard to walk among donkeys, sheep, alpacas, goats and chickens, open daily |
+| Mussett Holdings, Colo Vale | Southern Highlands, about 1 hour 15 minutes | Day, booked | A booked hands-on tour of an off-grid regenerative farm, with booked sessions |
+| Starline Alpacas, Broke | Hunter Valley, about 2 hours | Overnight | An alpaca farm that takes overnight guests, for a holiday short break |
+
+Open each farm's own page through our regional guides: the [Hawkesbury guide](/regions/nsw/hawkesbury), the [Southern Highlands guide](/regions/nsw/southern-highlands) and the [Hunter Valley guide](/regions/nsw/hunter-valley). Drive times are approximate and one way. As a rough guide, about 3 to 4 hours one way is an outer ceiling for a short break, not a sensible day-trip distance, so for a day trip keep the drive well short of that. Confirm the exact drive with a current maps estimate for your own departure point.
+
+## Farm recommendations and actual holiday opening
+
+This section is where you compare real options. Each entry below is drawn from the farm's own current information, with the source and the date it was checked. Because opening days, activities and prices change between school terms and holidays, confirm each with the farm before you travel.
+
+A farm being open on a normal weekend does not mean it is open, or running the same activities, during the school holidays. Farms may add holiday sessions or change their hours, so check each farm's holiday notice and confirm the exact dates you plan to visit.
+
+### Secret Garden Community Hub, Richmond (Hawkesbury)
+
+- Region and approximate one-way drive from Sydney: Hawkesbury, about 1 hour
+- Day visit or stay: day visit
+- What it is: a 15-acre working garden with farm animals, a nursery, a farm shop, a cafe and a playground, run by North West Disability Services (a disability-services charity) on the Western Sydney University Hawkesbury campus at Richmond. Source: secretgarden.org.au, checked 26 December 2026.
+- Open: the garden is open Monday to Saturday, 9am to 4pm (closed Sundays); it is open to everyone, with free parking on site close to the gate, and publishes no entry fee. Hours change in school holidays, so check the venue's What's On before you travel.
+- What children can do: feed the farm animals and use the enclosed playground and trampolines; the horses are run by Riding for the Disabled, so visitors look but do not touch or feed them. The venue does not publish age guidance, so check with it if you are bringing very young children.
+- Facilities: a cafe with about 80 undercover seats, a nursery and a farm shop. The venue publishes that it is wheelchair and pram accessible with an accessible toilet; it does not publish step-free path detail, baby-change or shade, so confirm those directly with it.
+- Booking: casual visits need no booking; groups of 10 or more should let the venue know in advance. Whether school-holiday visits need booking is not published, so check before a holiday trip.
+
+### Bilpin Fruit Bowl, Bilpin (Hawkesbury)
+
+- Region and approximate one-way drive from Sydney: Hawkesbury, about 1 hour 15 minutes to 1 hour 30 minutes, on the Bells Line of Road
+- Day visit or stay: day visit, seasonal pick-your-own
+- What it is: a family orchard with seasonal pick-your-own fruit and a cafe and shop selling pies, jams and cider. Source: bilpinfruitbowl.com.au, checked 26 December 2026.
+- Open: the cafe and shop open daily 8am to 5pm; the orchard opens for picking 10am to 3pm only when fruit is available, which is seasonal, so book ahead and check what is pickable on your dates.
+- What children can do: pick fruit in season. The farm does not publish other set activities for children.
+- Facilities: a cafe and shop on site. The farm does not publish picnic, toilet, parking or shade detail, so contact it if you need these.
+- Price and booking: pick-your-own needs advance booking, in two-hour sessions limited to 200 people, and costs from $20 per adult and $10 per child aged 3 to 12 (under 3 free); fruit taken home is charged separately, with no per-kilo price published. Picking runs only when fruit is available, so check the farm's booking page for dates. Checked 26 December 2026.
+
+### Starline Alpacas, Broke (Hunter Valley)
+
+- Region and approximate one-way drive from Sydney: Hunter Valley, about 2 hours
+- Day visit or stay: overnight farm stay, so it suits a holiday short break rather than a day trip
+- What it is: an alpaca farm at Broke that offers farm-stay accommodation and alpaca experiences. Its own page is linked from the [Hunter Valley guide](/regions/nsw/hunter-valley). Checked 26 December 2026.
+- Open: Starline offers farm-stay accommodation across several self-contained cottages, with capacities that vary by cottage (from two up to eight) and a two-night minimum; check-in is from 3pm and check-out by 10am. Confirm the right cottage and its capacity for your dates on the farm's booking page.
+- What children can do: children are welcome and the farm is family friendly, with a saltwater pool and a day-visit alpaca encounter with hand-feeding. The farm does not publish an age guide.
+- Price and booking: the day-visit alpaca encounter is $15 per adult and $10 per child aged 5 to 15, with concession, family-pass and school-group rates also published; nightly stay rates are on the farm's own booking page. No pets. Checked 26 December 2026.
+
+How to check holiday opening without guesswork:
+
+1. Find the farm's own website or its listing, and look for a holiday or seasonal notice, not just the standard weekly hours.
+2. Match the opening days to the exact dates you plan to travel, remembering that public holidays can change hours.
+3. If the activities you want are seasonal, such as animal feeding at set times or a particular harvest, confirm they run on your chosen day.
+4. If anything is unclear, contact the farm directly and note the date you checked, because holiday schedules are often updated close to the break.
+
+Paid placements: if any farm on this page has paid to be listed or is an affiliate, that will be disclosed clearly next to its entry. We do not rank a sponsor as the best option without a stated, fair method that applies to every farm equally.
+
+## Day trip versus overnight itinerary
+
+The right shape of trip depends on how far the farm is and how your children travel.
+
+A day trip suits a closer farm. A workable rhythm is to leave after an early breakfast, arrive mid morning when animals are often most active, break for lunch either at the farm or a nearby town, and head home by mid afternoon to beat tired children and heavy traffic. Keep the one-way drive modest so the time in the car does not outweigh the time on the farm.
+
+An overnight farm stay suits something further out, up to that outer short-break ceiling of roughly 3 to 4 hours one way. Driving out on the first afternoon, staying one or two nights, and doing the main farm activities on a full middle day can take the pressure off a long same-day return. It can also let younger children settle in rather than rushing. For an overnight option, confirm what is included in the stay and what costs extra, because farm stays vary widely.
+
+If you are unsure, a shorter, closer day trip is usually the safer first outing with young children, and you can save the longer stay for when they are a little older.
+
+## Season weather and availability considerations
+
+In hot weather, plan for sun and heat: morning visits are often more comfortable, and shade, water and a hat matter. In cold or wet weather, check whether the farm has covered or indoor areas so a wet day is not a wasted trip.
+
+Popular sessions can book out well ahead, and some farms cap daily numbers, so book early for the dates you want and have a second date or a second farm in mind.
+
+## Booking costs facilities and cancellations
+
+Before you commit, confirm the full cost, not just the headline entry price. Check whether children, infants and adults are priced differently, whether parking or specific activities cost extra, and whether a family pass is cheaper.
+
+On facilities, look for the specifics rather than a general label. Confirm the type of toilets and whether there are baby-change facilities, whether parking is on site and how far it is from the entrance, whether there is shade or covered seating, and whether you can bring your own food or must buy it there. We describe the features a farm has actually confirmed, and we do not assume any particular ability or need on your part.
+
+On cancellations, holidays are exactly when weather or a sick child can upend plans, so read the cancellation and refund terms before you pay, including whether a booking can be moved to another date.
+
+## FAQ
+
+Are these farms open every day of the school holidays?
+Not necessarily. Holiday hours can differ from normal weekly hours, and public holidays may change them again. Confirm the exact dates you plan to visit.
+
+Does Easter fall inside the April school holidays?
+Not in 2027. Easter 2027 (Good Friday 26 March to Easter Monday 29 March) sits inside Term 1, about two weeks before the autumn school holidays, which run Monday 12 April to Friday 23 April 2027. Easter and the April holidays do not always overlap, so always check the official NSW calendar for the year you are travelling. Source: NSW Department of Education and NSW Government, re-checked against the official pages on 26 December 2026.
+
+How far is too far for a day trip?
+Keep the one-way drive well under the roughly 3 to 4 hour short-break ceiling. For a comfortable day trip with children, shorter is better.
+
+Do I need to book ahead?
+Often yes during holidays, as popular farms cap numbers or sell timed sessions. Book early.
+
+## Next step
+
+Pick a farm by how far you want to drive and whether you want a day out or an overnight break, then confirm its holiday opening on the farm's own page before you go. The [Hawkesbury guide](/regions/nsw/hawkesbury) has the day trips, and the [Hunter Valley guide](/regions/nsw/hunter-valley) has farm stays for a holiday short break. These farms are not yet bookable on Visit My Farm, which is working to add bookable farm listings.
+
+Related guides: [Farm trips from Sydney](/from/sydney) and [Farm visits near Sydney for kids](/from/sydney/farm-visits-with-kids).</script>
+    <div class="body"></div>
+    <a class="totop" href="#top">Back to top</a>
+  </article>
+
+  <article class="page" id="vmf-054">
+    <div class="brief">
+      <span class="pill">VMF-054</span><span class="pill">Family compare</span><span class="pill alt">Trip planning</span>
+      <dl>
+        <dt>URL</dt><dd><code>/from/sydney/farm-visits-with-kids</code></dd>
+        <dt>Primary keyword</dt><dd class="kw">farm visits near sydney for kids</dd>
+        <dt>Word target</dt><dd>1800</dd>
+        <dt>SEO title</dt><dd>Farm Visits near Sydney for Kids</dd>
+        <dt>Meta</dt><dd>Compare farm visits near Sydney for kids by age, supervised activities, toilets, parking, costs and booking, to help their first farm day go smoothly.</dd>
+        <dt>Primary CTA</dt><dd>Find a farm to visit</dd>
+      </dl>
+    </div>
+    <script type="text/markdown"># Farm Visits near Sydney for Kids: Plan Their First Farm Day
+
+> Editorial guide, checked 26 December 2026. The farms named below are real, independent businesses; our regional guides link to each one's own website. They are not yet bookable on Visit My Farm. Opening, prices, ages and seasonal activities are set by each farm and change, so confirm them directly before you travel.
+
+## Quick answer and suitability
+
+Looking for farm visits near Sydney for kids? The best choice depends less on which farm is most famous and more on your children's ages, how far you want to drive, and what you need on the day, such as toilets, parking and shade. This guide helps you compare farms on those practical points so a first farm day can be relaxed rather than rushed.
+
+A quick suitability note: very young children usually do best with short visits, close animals and plenty of rest stops, while older children can handle longer activities and a bit more walking. Match the farm to the child, not the other way around, and never assume a given activity suits every age or ability.
+
+## Compare farms for kids
+
+These are real farms near Sydney that suit children, grouped by what makes each a good family day. Each farm's own page is linked from our regional guides, where you can check current detail. Ages, facilities and prices are set by each farm and change, so confirm them directly.
+
+| Farm | Region and approximate one-way drive | Day or stay | Why it suits kids |
+|---|---|---|---|
+| Secret Garden Community Hub, Richmond | Hawkesbury, about 1 hour | Day | Farm animals, a nursery, a playground and a cafe; open Monday to Saturday |
+| Bilpin Cider Co, Bilpin | Hawkesbury, about 1 hour 15 minutes to 1 hour 30 minutes | Day | An orchard to walk among donkeys, sheep, alpacas, goats and chickens, open daily |
+| Watkins Family Farm, Laughtondale | Hawkesbury, about 1 to 1.5 hours | Day, seasonal | Pat and feed sheep and chickens, watch the lambs, plus citrus picking on weekends |
+| Bilpin Fruit Bowl, Bilpin | Hawkesbury, about 1 hour 15 minutes to 1 hour 30 minutes | Day, seasonal | Pick-your-own fruit in season and a cafe |
+| Hunter Valley Resort and Farm, Pokolbin | Hunter Valley, about 2 hours | Day | A meet-and-feed animal farm |
+
+Open each farm's own page through our regional guides: the [Hawkesbury guide](/regions/nsw/hawkesbury) and the [Hunter Valley guide](/regions/nsw/hunter-valley). Drive times are approximate and one way, so confirm each with a current maps estimate for your own starting point.
+
+## Detailed farm recommendations
+
+Each entry below is drawn from the farm's own current listing, with the source and the date it was checked. Because activities, prices and facilities change between seasons, confirm each with the farm before you visit.
+
+### Secret Garden Community Hub, Richmond (Hawkesbury)
+
+- Region and approximate one-way drive from Sydney: Hawkesbury, about 1 hour
+- Day visit or stay: day visit
+- What it is: a 15-acre working garden with farm animals, a nursery, a farm shop, a cafe and a playground, run by North West Disability Services (a disability-services charity) on the Western Sydney University Hawkesbury campus at Richmond. Open Monday to Saturday, with free parking and no published entry fee. Source: secretgarden.org.au, checked 26 December 2026.
+- Why it suits kids: farm animals, open space and a playground in one place, with a cafe for a break.
+- Good to know: open Monday to Saturday 9am to 4pm, with free parking close to the gate. You can feed the farm animals, and there are horses to see (run by Riding for the Disabled, so look but do not touch or feed). The venue publishes that it is wheelchair and pram accessible with an accessible toilet; it does not publish step-free path detail, baby-change or age guidance, so confirm those directly with it.
+
+### Bilpin Cider Co, Bilpin (Hawkesbury)
+
+- Region and approximate one-way drive from Sydney: Hawkesbury, about 1 hour 15 minutes to 1 hour 30 minutes, on the Bells Line of Road
+- Day visit or stay: day visit
+- What it is: a 10-acre property with grounds open to walk, among donkeys, sheep, alpacas, goats and chickens, plus a kiosk, kitchen and cellar door. Open daily except Christmas Day. Source: bilpincider.com, checked 26 December 2026.
+- Why it suits kids: animals to see as you walk the grounds among donkeys, sheep, alpacas, goats and chickens, and food on site. Walking the grounds needs no booking; table bookings are taken only for groups of eight or more, and walk-ins are welcome.
+- Good to know: open Monday to Friday 10am to 4pm, and weekends and public holidays 10am to 5pm (closed Christmas Day); the site publishes no entry fee. The farm does not publish whether children can feed or touch the animals, the surface underfoot, toilets or parking, so contact it for these.
+
+### Watkins Family Farm, Laughtondale (Hawkesbury)
+
+- Region and approximate one-way drive from Sydney: Hawkesbury, about 1 to 1.5 hours, via Wisemans Ferry
+- Day visit or stay: day visit, seasonal
+- What it is: a family farm where you can pat and feed sheep and chickens, and watch the lambs and pick citrus, with a fruit stall; bring a picnic. Source: watkinsfamilyfarm.com.au, checked 26 December 2026.
+- Why it suits kids: you can pat and feed sheep and chickens, and watch the lambs and pick citrus.
+- Season: open weekends in its fruit season; its page shows the current season has finished and looks ahead to a new season from June 2027, with exact dates not yet set. The farm asks you to text ahead (its page gives a mobile number and shows no online booking); children pick free sharing a parent's bucket and each adult buys at least one bucket. Wear comfy shoes and bring a hat.
+
+A note on how we compare: we describe only the features a farm has actually confirmed, written out specifically, such as the type of toilets or whether parking is on site. We avoid broad labels, and we do not assume what any child or adult can or cannot do. If any listing on this page is paid or an affiliate, that is disclosed next to the entry, and no sponsor is ranked best without a stated method applied fairly to every farm.
+
+## Choose by child age or group needs
+
+Children of different ages get different things from a farm, so choose with the youngest in your group in mind.
+
+For toddlers and preschoolers, look for close contact with small, calm animals, short walking distances, somewhere to sit and rest, and easy access to toilets and baby-change facilities. Shorter visits usually work better than a full day.
+
+For primary-age children, hands-on activities tend to hold attention well, such as supervised feeding, collecting produce, or a tractor or trailer ride where offered. They can usually manage more walking and a longer visit.
+
+For a mixed-age group or a larger family outing, favour farms with a spread of activities so different ages are occupied at once, and check whether a family ticket is available. If anyone in your group has specific access needs, confirm the exact ground surfaces, step-free routes and facilities directly with the farm rather than relying on a general claim.
+
+## Travel and suggested visit plan
+
+For most families, a closer farm visited as a day trip is the easiest first outing. Keep the one-way drive modest so your time is spent on the farm, not in the car. As a rough rule, aim well under the roughly 3 to 4 hour one-way distance that marks the outer edge of a short break, and save anything near that for an overnight stay rather than a day trip.
+
+A simple day plan that works with young children: leave after an early breakfast, arrive mid morning when animals are often active, take a proper lunch and rest break, do one more activity, then head home by mid afternoon before children tire and traffic builds. Pack water, sun protection, a change of clothes for little ones, and closed shoes suitable for a farm.
+
+## Costs facilities booking and safety information
+
+Confirm the full cost before you book, not just the entry price. Check how children, infants and adults are priced, whether parking or particular activities cost extra, and whether a family pass saves money.
+
+On facilities, confirm the specifics you will rely on with children: the type of toilets and whether baby-change is available, whether parking is on site and how far from the entrance, whether there is shade or covered seating, and the food situation.
+
+On booking, many farms sell timed sessions or cap daily numbers, especially in busy periods, so book ahead for the day you want and keep a backup date.
+
+On safety, check the farm's own guidance before you go. This often covers supervision of children around animals, hand-washing after animal contact, and any areas that are off limits. Follow the farm's instructions on the day, and keep young children within arm's reach around larger animals.
+
+## FAQ
+
+What is the best farm near Sydney for young kids?
+It depends on your child's age and what you need on the day. For under-fives, prioritise close calm animals, short distances, and easy toilet and rest access.
+
+Are the activities supervised by staff?
+This varies. Some farms run staff-led sessions at set times, while others are more self-guided. Confirm before you book. For the farms here: none of these farms publishes a set child-supervision rule, so confirm what each expects; at Secret Garden you feed the animals yourself and the horses are there to see. Checked 26 December 2026.
+
+Do the farms have toilets and parking?
+Most family farms do, but confirm the type of toilets, baby-change facilities and whether parking is on site. For the farms here: Secret Garden has an accessible toilet and free parking close to the gate; Ford's charges $20 per car and points visitors to the toilets at the Wisemans Ferry public park (it lists no toilet on the farm itself); and Bilpin Fruit Bowl, Bilpin Cider and Watkins do not publish toilet or parking detail, so ask them. Checked 26 December 2026.
+
+How much does a farm visit cost?
+Prices vary by farm and by age, and some activities or parking may cost extra. Check the full breakdown and the date you checked it. For the farms here: Ford's charges $20 per car for entry, with citrus at $5 a kilo; Bilpin Fruit Bowl charges a pick-your-own entry from $20 per adult and $10 per child aged 3 to 12 (under 3 free), with fruit taken home charged separately and no per-kilo price published (Bilpin checked 26 December 2026); Secret Garden is open to everyone with free parking and does not publish an entry fee. Checked 26 December 2026.
+
+## Next step
+
+To find a farm that fits your children's ages, your drive limit and the facilities you need, start with the [Hawkesbury guide](/regions/nsw/hawkesbury), which lists animal farms and orchards, then confirm the details on each farm's own page before you go. These farms are not yet bookable on Visit My Farm, which is working to add bookable farm listings.
+
+Related guides: [Farm trips from Sydney](/from/sydney) and [School holiday farm trips from Sydney](/from/sydney/school-holiday-farm-trips).</script>
+    <div class="body"></div>
+    <a class="totop" href="#top">Back to top</a>
+  </article>
+
+  <article class="page" id="vmf-055">
+    <div class="brief">
+      <span class="pill">VMF-055</span><span class="pill">Overseas guests</span><span class="pill alt">Trip planning</span>
+      <dl>
+        <dt>URL</dt><dd><code>/from/sydney/overseas-friends</code></dd>
+        <dt>Primary keyword</dt><dd class="kw">where to take overseas friends near sydney</dd>
+        <dt>Word target</dt><dd>1850</dd>
+        <dt>SEO title</dt><dd>Where to Take Overseas Friends near Sydney</dd>
+        <dt>Meta</dt><dd>Hosting overseas friends? Compare farm and country experiences near Sydney by available time and interests, from half-day visits to overnight farm stays.</dd>
+        <dt>Primary CTA</dt><dd>Find a farm to visit</dd>
+      </dl>
+    </div>
+    <script type="text/markdown"># Where to Take Overseas Friends near Sydney: Farm and Country Experiences
+
+> Editorial guide, checked 26 December 2026. The farms named below are real, independent businesses; our regional guides link to each one's own website. They are not yet bookable on Visit My Farm. Opening, prices and seasonal activities change, so confirm the detail with each farm before you plan around it.
+
+Showing overseas friends a side of Australia they cannot get in the city centre can be one of the nicest parts of hosting. Farms and country outings can give them open space, local food, and animals they may only have seen in photos. This guide compares farm and country experiences near Sydney so you can pick the one that fits the time you have and the people you are hosting.
+
+## Quick answer by available time and interests
+
+Where to take overseas friends near Sydney comes down to two things: how much time you have, and what your friends actually enjoy. With a few spare hours, a half-day farm visit works well. With a full day free, a day trip to a farm or country area can give everyone room to slow down. With a weekend, an overnight farm stay can let your friends wake up in the country.
+
+Interests matter as much as time. Some may want to feed and hold animals, others may come for local food, and others simply want quiet and open views after a busy city holiday. Do not assume everyone in the group wants the same thing, or the same pace. If you are planning a wider trip, start from [things to do from Sydney](/from/sydney) and narrow down from there.
+
+## Compare farm-and-country experiences
+
+The table below compares the main types of outing. Check live drive times and booking details for each specific farm before you commit, because they change with traffic, season and operator.
+
+| Experience | Best for | Time needed | Approximate one-way drive from Sydney | Pace | Typical booking |
+|---|---|---|---|---|---|
+| Hands-on animal farm | Friends who want to feed or meet farm animals | Half-day to full day | about 1 to 2 hours (Hawkesbury to Hunter Valley) | Relaxed, some walking | Often booked sessions |
+| Pick-your-own or produce farm | Friends who like being outdoors and taking food home | Half-day to full day | about 1 to 1.5 hours (Hawkesbury orchards) | Active, on your feet | Seasonal; some booked |
+| Overnight farm stay | Friends who want to slow down and see rural life | Overnight or weekend | about 2 hours (Hunter Valley) | Very relaxed | Book ahead |
+| Food and produce outing | Friends who travel for local produce | Full day | about 1.5 to 2 hours (Southern Highlands, Hunter Valley) | Relaxed, seated options | Some booked, some walk-in |
+| Native wildlife and bush experience | Friends who want to see Australian animals and landscape | Half-day to full day | Varies; confirm per venue | Mixed, choose your trail | Confirm per venue |
+
+As a rough guide, keep anything you want to do as a comfortable day trip well inside a couple of hours each way. About 3 to 4 hours one way is an outer ceiling for a short overnight break, not a sensible day-trip default. Do not assume a well-known region is close just because the name is familiar; always check the actual one-way drive for the specific farm.
+
+## Detailed recommendations and why they suit visitors
+
+Below are the experience types in more detail, with why each tends to land well with overseas guests. Confirm the specific features, because what each farm offers varies.
+
+### Hands-on animal farms
+
+If your friends enjoy animals, feeding a sheep or meeting an alpaca can be an easy highlight to plan around. Hands-on animal farms suit mixed groups because there is usually something gentle to do, and the walking is often short. They work for friends who want a warm, easy outing rather than a big adventure. Hunter Valley Resort and Farm at Pokolbin is a meet-and-feed animal farm, and in the Hawkesbury, Bilpin Cider Co lets you walk an orchard among donkeys, sheep, alpacas, goats and chickens; both are linked from our [Hunter Valley](/regions/nsw/hunter-valley) and [Hawkesbury](/regions/nsw/hawkesbury) guides. Confirm which animals guests can touch or feed, whether sessions run to a timetable, and any age limits.
+
+### Pick-your-own and produce farms
+
+Picking fruit or vegetables straight from the ground or tree can give friends a story to take home, and there is often something to eat on the way. These outings suit people who are happy on their feet and enjoy being busy. The catch is that picking is seasonal, so the crop and even whether the farm is open depends on the time of year. In the Hawkesbury, Bilpin Fruit Bowl offers pick-your-own fruit, and towards Wisemans Ferry, Ford's Farm runs citrus picking from late May or early June, and Watkins Family Farm opens weekends in its fruit season (next from June 2027); see the [Hawkesbury guide](/regions/nsw/hawkesbury). Check what is in season during your friends' visit before you plan around it.
+
+### Overnight farm stays
+
+A farm stay can change how overseas friends see the country. Waking up to animals and open paddocks, rather than a hotel corridor, can feel like a different kind of holiday. Farm stays suit friends who want to slow right down, and groups who would rather share one place than rush between sights. In the Hunter Valley to the north, Starline Alpacas at Broke takes overnight guests on a working alpaca farm; see the [Hunter Valley guide](/regions/nsw/hunter-valley). Because you are staying over, confirm what is included, what meals are provided or whether you self-cater, and what there is to do on site in the evening.
+
+### Food and produce outings
+
+If your friends travel for food, a day among local growers and makers can be a good change from another restaurant meal. These outings tend to offer plenty of seated time, which helps when the group has a mix of energy levels. In the Southern Highlands, Moonacres at Robertson is an organic farm with a cooking school and farm restaurant, and Bowral Honey Farm runs beekeeping and honey tours; the Hunter Valley is also known for its food and wine. See the [Southern Highlands](/regions/nsw/southern-highlands) and [Hunter Valley](/regions/nsw/hunter-valley) guides. If anyone is driving, plan the day around that from the start, and confirm whether venues take walk-ins or need booking and whether food is served on site.
+
+### Native wildlife and bush experiences
+
+Seeing Australian animals in a more natural setting, and walking in the bush, can give overseas friends the landscape they often picture when they think of Australia. These experiences can flex from a gentle boardwalk to a longer walk, so they suit groups with different fitness levels if you choose the right trail. We have not yet verified a specific wildlife or bush experience for this guide, so none is named here.
+
+## One-day and overnight itinerary options
+
+Here are two simple shapes you can adapt once you have picked a farm and confirmed its times.
+
+A full-day plan works well when you have one day and want a relaxed rhythm. Leave Sydney mid-morning after breakfast, so you are not rushing through peak traffic. Arrive at the farm for the late morning, do the main activity, and build in a proper lunch, either on site or at a nearby town. Keep the afternoon loose, with time for a short walk or a second stop, and aim to start the drive back before everyone is tired. This suits friends who want to see the country without a long day on their feet.
+
+An overnight plan suits a weekend and can take the pressure off the drive. Travel out in the afternoon, settle into a farm stay, and let the first evening be slow. Use the full next day for the main activities, then drive home in the later afternoon. Because you are not trying to fit everything into one day, this plan can be kinder to friends who are jet-lagged or who simply prefer a gentle pace. Confirm check-in and check-out times so your driving does not clash with them.
+
+## Transport, meals and practical hosting details
+
+Plan on a car for most farm outings near Sydney, and check public transport for each farm before you go. If no one in the group drives, check whether the farm is reachable by train or coach plus a short taxi, or whether a tour already includes transport.
+
+For meals, do not assume food is available on site. Some farms have a cafe, some allow picnics, and some have nothing nearby, so confirm this before you leave and pack water and snacks either way. Ask in advance about anything your friends need, such as vegetarian, halal or allergy-friendly options, rather than hoping it is covered.
+
+A few practical hosting notes help the day run smoothly. Tell friends to wear closed shoes and bring sun protection and a layer for changing weather. Check whether card payment works on site or whether you need cash. Confirm parking, and whether bookings are needed for the day and time you want.
+
+## Alternatives for different interests or pace
+
+Not everyone in a group wants the same day, so it helps to have options ready.
+
+- For friends who want a relaxed, low-walking day, lean towards an animal farm with short paths, or a food and wine outing with plenty of seating.
+- For friends who want to be active, a pick-your-own farm or a longer bush walk gives them more to do.
+- For friends short on time, choose a half-day visit rather than a long drive.
+- For friends who prefer quiet, an overnight farm stay away from crowds often suits better than a busy day attraction.
+- For a mixed group, pick a farm that offers more than one thing, so people can split off and rejoin.
+
+## FAQ
+
+**How far should we drive to take overseas friends to a farm?**
+For a comfortable day trip, keep the drive well inside a couple of hours each way. Treat about 3 to 4 hours one way as an outer limit for an overnight break, not a day trip. Always check the real one-way drive for the specific farm.
+
+**Do we need to book ahead?**
+Often yes, especially for animal sessions, farm stays and weekends. Confirm with each farm, because booking rules differ. For example, Bilpin Fruit Bowl and Ford's both require a booking, while Starline's day-visit alpaca encounter needs none. Checked 26 December 2026.
+
+**What if the weather is bad?**
+Ask the farm what runs in wet weather and whether there is cover, and keep an indoor backup in mind. Few of the farms here publish a wet-weather policy: Starline's alpaca encounter runs in all weather, and Tocal has limited undercover walkways and sells ponchos, but most others publish nothing, so ask before you travel. Checked 26 December 2026.
+
+## Next step
+
+Pick an experience by the time you have and what your friends enjoy, then open the relevant regional guide for real farms and links to their own pages: the [Hawkesbury](/regions/nsw/hawkesbury) for a day out, the [Southern Highlands](/regions/nsw/southern-highlands) for food and farm experiences, or the [Hunter Valley](/regions/nsw/hunter-valley) for an overnight. Confirm the detail with each farm before you go. These farms are not yet bookable on Visit My Farm, which is working to add bookable farm listings.</script>
+    <div class="body"></div>
+    <a class="totop" href="#top">Back to top</a>
+  </article>
+
+  <article class="page" id="vmf-056">
+    <div class="brief">
+      <span class="pill">VMF-056</span><span class="pill">Visiting parents</span><span class="pill alt">Trip planning</span>
+      <dl>
+        <dt>URL</dt><dd><code>/from/sydney/visiting-parents</code></dd>
+        <dt>Primary keyword</dt><dd class="kw">where to take parents visiting from overseas near sydney</dd>
+        <dt>Word target</dt><dd>1760</dd>
+        <dt>SEO title</dt><dd>Where to Take Visiting Parents near Sydney</dd>
+        <dt>Meta</dt><dd>Hosting visiting parents? Compare farm and country outings near Sydney on walking, seating, toilets, shade, dining and travel, with relaxed and active options.</dd>
+        <dt>Primary CTA</dt><dd>Find a farm to visit</dd>
+      </dl>
+    </div>
+    <script type="text/markdown"># Where to Take Visiting Parents near Sydney: Farm Visits and Country Outings
+
+> Editorial guide, checked 26 December 2026. The farms named below are real, independent businesses; our regional guides link to each one's own website. They are not yet bookable on Visit My Farm. Walking, seating, toilets, prices and opening are set by each farm and change, so confirm them directly before you travel.
+
+When you are working out where to take parents visiting from overseas near Sydney, the details often decide the day: how far they will walk, where they can sit, where the toilets are, and how long the drive is. This guide compares farm visits and country outings on those practical points, so you can plan around what suits your parents rather than guessing.
+
+## Quick answer without assumptions about age or ability
+
+The right outing depends on what your parents are comfortable with on the day, not on their age. Some will happily walk a farm all afternoon; others want short, flat paths and plenty of places to rest. Rather than assume, plan around the things you can check: the actual walking distance, how much seating there is, where the toilets are, whether there is shade, where you will eat, and how long the drive takes.
+
+A good approach is to pick an outing that can flex. Choose a farm where a short, easy loop is possible, with the option to do more if everyone is feeling up to it. That way one plan works whether your parents want a gentle morning or a fuller day. If you are planning a longer stay, start from [things to do from Sydney](/from/sydney).
+
+## Compare walking, seating, toilets and travel
+
+Use this table to compare outings on the practical features that matter most. Confirm every figure with the specific farm before you go, because facilities change and are often not described clearly online.
+
+| Outing (example farm) | Walking | Seating | Toilets | Shade | Dining | Approximate one-way drive |
+|---|---|---|---|---|---|---|
+| Animal farm and garden (Secret Garden, Richmond) | Confirm | Confirm | Confirm | Confirm | Cafe on site | Hawkesbury, about 1 hour |
+| Orchard walk with animals (Bilpin Cider Co) | Confirm | Confirm | Confirm | Confirm | Kiosk and kitchen | Hawkesbury, about 1 hour 15 minutes to 1 hour 30 minutes |
+| Farm stay (Starline Alpacas, Broke) | Confirm | Confirm | Confirm | Confirm | Confirm | Hunter Valley, about 2 hours |
+| Food and farm outing (Moonacres, Robertson) | Confirm | Confirm | Confirm | Confirm | Restaurant | Southern Highlands, about 1 hour 45 minutes |
+| Pick-your-own orchard (Bilpin Fruit Bowl) | Confirm | Confirm | Confirm | Confirm | Cafe on site | Hawkesbury, about 1 hour 15 minutes to 1 hour 30 minutes |
+
+Keep the drive short enough to be comfortable both ways on the same day. A long day in the car can undo a gentle outing, so for a day trip stay well inside a couple of hours each way, and treat about 3 to 4 hours one way as an outer ceiling only for an overnight break. Do not assume a region is close because the name is familiar; check the real one-way drive for the exact farm.
+
+## Detailed outings with verified practical features
+
+Here are the main options in more detail, with the practical features to confirm for each. State the specific verified feature when you plan, rather than relying on labels like accessible, because what that means varies from farm to farm.
+
+### Animal farm visits
+
+An animal farm can be an easy, warm outing that often needs little walking, which suits parents who want something gentle. The key questions are how far it is from the car park to the animals, whether the ground is flat and firm, how many seats there are along the way, and whether there is shade to wait in. The Secret Garden at Richmond is a working garden with farm animals, a cafe and a playground, and Bilpin Cider Co has an orchard to walk among farm animals; both are in the [Hawkesbury guide](/regions/nsw/hawkesbury). Confirm the practical detail rather than assuming the site is easy to get around.
+
+### Produce and pick-your-own farms
+
+Picking produce can be rewarding, but it usually means more time on your feet and often uneven or soft ground between rows. This can suit active parents and be harder for those who prefer flat, short paths. In the Hawkesbury, Bilpin Fruit Bowl offers pick-your-own fruit, and Ford's Farm near Wisemans Ferry runs citrus picking from late May or early June, and Watkins Family Farm opens weekends in its fruit season (next from June 2027); see the [Hawkesbury guide](/regions/nsw/hawkesbury). Check the surface underfoot, whether there is somewhere to sit and wait, and whether the crop is in season during the visit.
+
+### Farm stays
+
+A farm stay can work as a relaxed day visit or an overnight, and the slower pace often suits visiting parents well. In the Hunter Valley, Starline Alpacas at Broke takes overnight guests; see the [Hunter Valley guide](/regions/nsw/hunter-valley). For a day, confirm how much of the property involves walking and whether there is a place to sit through the middle of the day. For an overnight, confirm the walk from parking to the room, whether there are steps or a ground-floor option, and where the bathroom is in relation to the room.
+
+### Food and country-town outings
+
+A day built around local food and a country town can give parents plenty of seated time and easy toilets, which can take the pressure off. The walking is usually short and on footpaths, though some older towns have uneven surfaces. In the Southern Highlands, Moonacres at Robertson is an organic farm with a cooking school and farm restaurant, and nearby towns have places to eat; see the [Southern Highlands guide](/regions/nsw/southern-highlands). Confirm where you can park close to where you will eat, whether venues need booking, and whether there is step-free access where you plan to sit.
+
+### Gentle bush or garden walks
+
+A short bush or garden walk can give parents the Australian landscape without a demanding hike, if you pick the right path. Look for a flat, well-formed trail, a stated distance, benches along the way, and shade. For a gentle garden option, the Secret Garden at Richmond is a 15-acre garden with a cafe (see the [Hawkesbury guide](/regions/nsw/hawkesbury)); we have not yet verified a specific bush walk for this guide. Avoid assuming a trail is gentle from its name; confirm the surface, the gradient and the length.
+
+## Flexible relaxed and active itinerary options
+
+Plan a shape that can flex on the day, so you are not locked into more than your parents want.
+
+A relaxed plan keeps everything short and seated. Leave Sydney after the morning rush, arrive mid to late morning, do one main activity with a short, flat walk, and build in a long, unhurried lunch with easy toilets nearby. Keep the afternoon light, with time to sit, and head back before anyone is tired. This suits parents who want a calm day out.
+
+An active plan uses the same outing but adds more walking or a second stop for those who want it. After the main activity and lunch, add a longer walk, a pick-your-own session, or a second nearby stop, while leaving the option to skip it. Building the day this way means one plan can cover both a gentle and a fuller version, so no one need feel rushed or held back.
+
+## Meals, transport, booking and weather alternatives
+
+For meals, confirm what is available on site, because some farms have a cafe, some allow picnics, and some have nothing nearby. Ask about seating and about dietary needs such as vegetarian, halal or allergy-friendly options in advance, and carry water and snacks regardless.
+
+For transport, a car is usually the most comfortable way to reach rural properties, and it lets you park close and leave when it suits. If no one drives, check whether the farm is reachable by train or coach plus a short taxi, or whether a tour includes transport. Confirm parking close to the entrance if walking distance is a concern.
+
+For booking, confirm whether you need to book the day, time or any session in advance, especially on weekends. For weather, ask what runs in the heat or the wet, whether there is cover and shade, and keep a simpler backup in mind for a very hot or wet day.
+
+## Questions to ask before choosing
+
+Before you book, a short call or message to the farm answers most of what matters:
+
+- How far is the walk from the car park to the main activity, and is the ground flat and firm?
+- How many places are there to sit along the way?
+- Where are the toilets, and are they easy to reach?
+- Is there shade to rest in, especially in warm weather?
+- Is food available on site, and is there seating for a meal?
+- Do we need to book, and are there quieter times of day?
+- If someone cannot manage stairs or long walking, what parts can they still enjoy?
+
+## FAQ
+
+**How long a drive is reasonable for visiting parents?**
+Keep a day trip well inside a couple of hours each way so the car time does not wear everyone out. Treat about 3 to 4 hours one way as an outer limit for an overnight only. Check the real one-way drive for the specific farm.
+
+**How do I know if a farm is easy to get around?**
+Ask about the exact walking distance, the path surface, seating and toilets, rather than relying on the word accessible. For the farms here, Tocal and Bowral Honey Farm do not publish full access detail on their own pages, so confirm wheelchair access, accessible toilets, paths and seating with them directly before you rely on them (checked 26 December 2026). Secret Garden publishes that it is wheelchair and pram accessible with an accessible toilet, though it does not detail path surfaces or seating; checked 26 December 2026.
+
+**What if my parents want different amounts of activity?**
+Choose an outing that offers a short, flat option and a longer one on the same site, so everyone can do as much or as little as they like.
+
+## Next step
+
+Pick an outing by how far your parents will walk and how far you want to drive, then confirm the practical detail with each farm before you go. The [Hawkesbury guide](/regions/nsw/hawkesbury) lists animal farms and orchards; check each farm's walking distance and paths on its own page. The [Southern Highlands guide](/regions/nsw/southern-highlands) adds food and farm outings. These farms are not yet bookable on Visit My Farm, which is working to add bookable farm listings.</script>
+    <div class="body"></div>
+    <a class="totop" href="#top">Back to top</a>
+  </article>
+
+  <article class="page" id="vmf-057">
+    <div class="brief">
+      <span class="pill">VMF-057</span><span class="pill">Group stay</span><span class="pill alt">Trip planning</span>
+      <dl>
+        <dt>URL</dt><dd><code>/from/sydney/three-generation-farm-weekend</code></dd>
+        <dt>Primary keyword</dt><dd class="kw">multigenerational farm stays near sydney</dd>
+        <dt>Word target</dt><dd>1980</dd>
+        <dt>SEO title</dt><dd>Farm Weekends near Sydney for Three Generations</dd>
+        <dt>Meta</dt><dd>Compare multigenerational farm stays near Sydney by bedrooms, bathroom access, steps and capacity, with a two-night plan for all ages.</dd>
+        <dt>Primary CTA</dt><dd>Find a farm to visit</dd>
+      </dl>
+    </div>
+    <script type="text/markdown"># Farm Weekends near Sydney for Kids, Parents and Grandparents
+
+> Editorial guide, checked 26 December 2026. The farm stays named below are real, independent businesses; our Hunter Valley guide links to each one's own website. They are not yet bookable on Visit My Farm. The Starline figures below are from the farm's own cottage pages (checked 26 December 2026); still confirm the exact cottage's bedrooms, bathrooms, access and capacity directly with the host before you book, because they vary by cottage.
+
+## Quick answer and group suitability
+
+A farm weekend can work for three generations when one property sleeps everyone comfortably and the layout suits both small children and older adults. The things that decide this are concrete: how many bedrooms and beds, where the bathrooms sit, whether there are steps to the entrance or between living areas, and how much space there is to spread out. This page helps you compare multigenerational farm stays near Sydney on those points, so you book a place that genuinely fits your group rather than one that only looks right in photos. Start your own search any time from the [Sydney farm stays hub](/from/sydney).
+
+## Compare capacity, bedrooms, bathrooms and access
+
+Use the table below as a checklist when you shortlist properties. The Starline figures are from the farm's own cottage pages; still confirm each with the host before you book, because bed counts, bathroom locations and step details change between properties and over time. Ask specifically how many beds are real beds versus sofa beds, and whether any bedroom and bathroom sit on a single level without steps.
+
+| Property | Sleeps (total) | Bedrooms | Bed configuration | Bathrooms | Single-level access | Steps to entrance | One-way drive from Sydney |
+|---|---|---|---|---|---|---|---|
+| Starline Alpacas, Broke | 2 to 8, depending on the cottage | 1 to 3, depending on the cottage | King, queen and single beds; the Waterview and Mountain View cottages have an en-suite to every bedroom | 1 to 3, depending on the cottage | Robert's Cottage is wheelchair-accessible, with a wheelchair-friendly bathroom; others vary | Varies by cottage | Hunter Valley, about 2 hours |
+
+Starline is a multi-cottage farm, not a single house, so the figures above are a range across its cottages, taken from the farm's own cottage pages and checked 26 December 2026. A three-generation group books one larger cottage (the largest sleep up to eight), or two of the cottages. Confirm the exact cottage, its beds and its access with the farm before booking, and state the features plainly rather than relying on the word accessible.
+
+A note on reading the table: a high total sleeping number often relies on sofa beds or bunks, which suit older children more than grandparents. Treat the "sleeps" figure as a ceiling, not a comfort rating, and match real beds to the people who need them most.
+
+## Detailed verified accommodation options
+
+Below is the verified option profile for Starline, from the farm's own cottage pages and checked 26 December 2026. The surrounding guidance is general. Always confirm the exact cottage's figures with the farm, and never carry a figure over from another property.
+
+### Option one: Starline Alpacas, Broke (Hunter Valley)
+
+An alpaca farm at Broke, north of Sydney, that offers farm-stay accommodation across several self-contained cottages plus a day-visit alpaca encounter. Its own page is linked from the [Hunter Valley guide](/regions/nsw/hunter-valley). The detail below is from the farm's own cottage pages, checked 26 December 2026; because the cottages differ, confirm the exact one with the farm.
+
+- Group capacity: cottages sleep from two to eight; the largest (Waterview C and D, and Top Cottage) sleep up to eight across three bedrooms, while the smallest (the Stockyard Suite and Gardener's Cottage) sleep two. For a larger group, book more than one cottage, because the farm does not publish which cottages adjoin. Confirm the exact cottage, its bedrooms and its bed count for your group with the farm.
+- Bedrooms: one to three per cottage. The farm publishes step and level detail for only some cottages (see Access), so confirm which bedrooms are on the ground floor for the cottage you choose.
+- Bathrooms: one to three per cottage; the Waterview and Mountain View cottages have an en-suite to every bedroom. Confirm whether a bathroom sits beside a ground-floor bedroom for your cottage.
+- Access: Robert's Cottage is wheelchair-accessible, with a wheelchair-friendly bathroom, and one Mountain View cottage also has wheelchair access; by contrast the Stockyard Suite has three internal steps and Gardener's Cottage has seven steps. The other cottages do not publish step detail, so confirm the path from the car to the door, and to the nearest bathroom, for your cottage.
+- Cooking facilities: most cottages have a full kitchen (gas stove, microwave, fridge; some also have an oven) and a covered veranda with a barbecue; the Stockyard Suite has a kitchenette only. Confirm the kitchen for your cottage if you are catering for the whole group.
+- One-way drive from Sydney: about 2 hours; confirm the route for your departure suburb
+
+### Other options
+
+We have not yet verified a second whole-property farm stay that suits three generations. The other verified farm stay near Sydney, the Summerhouse at Little Valley Farm near Laguna, is adults-only (no children or infants), so it does not suit a three-generation group. We will add more options as each is verified from the host's own listing.
+
+When you compare these options, weigh the parts that matter to your group in this order: a bed each person can sleep in well, a bathroom that reaches the people who need it at night without stairs, a kitchen that can feed everyone at once, and enough indoor and covered outdoor space for a wet afternoon. Photos rarely show steps clearly, so ask the host to describe the path from the car to the front door, and from the main living area to the nearest bathroom, in plain words. If a grandparent uses a walking frame or a pram needs to come inside, say so when you enquire and ask for a specific answer rather than a reassurance.
+
+Also confirm the quiet practicalities that make a three-generation weekend easier: whether a cot or high chair is provided or can be requested, whether there is a bath as well as a shower for small children, heating and cooling in bedrooms, mobile coverage and whether there is a landline, and how far it is to the nearest pharmacy or medical centre. Starline publishes some of this (a saltwater pool, all linen and towels supplied, and no housekeeping during the stay) but not cot, high-chair or nearest-medical detail, so ask the farm for those.
+
+## Choose room layouts and shared facilities
+
+The layout that works best usually puts the people who wake at night closest to a bathroom. If grandparents prefer not to climb stairs, look for a property with at least one ground-floor bedroom and a ground-floor bathroom, and confirm both with the host. Families with babies often want the nursery or child's room next to the parents, and a little distance from the grandparents so early mornings do not wake everyone.
+
+Shared facilities decide how the group spends time together. A single large living and dining space lets three generations share meals and games, while a second sitting area gives teenagers or napping toddlers somewhere separate. For cooking, a group of eight or more is usually far easier to cater for in a kitchen with a full-size oven, plenty of fridge space and a dishwasher; ask whether there is enough crockery and seating for your full number. Outdoors, a flat, fenced area near the house is useful for young children, and shade and seating matter for older adults. Confirm whether farm animals are behind fencing and which areas children may enter unsupervised. At Starline the farm asks guests to drive at no more than 10 km/h because there are children and animals on the property, and to feed animals only with the feed it provides; it does not publish cottage-by-cottage seating numbers or fencing detail, so confirm the kitchen seating and which areas children may enter for your cottage.
+
+## Two-night itinerary with optional activities
+
+This is a flexible template, not a fixed schedule. Keep the pace gentle so the youngest and oldest in the group are not worn out, and treat every listed activity as optional and weather-dependent.
+
+Day one: arrive late morning or early afternoon after the drive, settle in, and let everyone find their bed and the nearest bathroom before you unpack food. Spend the first afternoon close to the house: a short walk to see the animals, time in the garden, and an early shared dinner. An unhurried first evening helps young children and older adults adjust.
+
+Day two: a full day on or near the farm. In the morning, join any host-run activity the property offers, for example animal feeding or a farm walk, keeping it short enough for small legs and comfortable for grandparents. In the afternoon, split the group if it suits: some rest at the house while others take a longer walk or visit a nearby town. A shared evening meal works well as the anchor of the day.
+
+Day three: a slow morning, a final look at the animals, then pack and leave before checkout. At Starline the host-run activity is the alpaca encounter and hand-feeding; for nearby attractions, check each one's own current opening days and distance before you build it into the day.
+
+## Minimum stays, costs, policies and booking
+
+Weekend bookings at farm stays often carry a minimum number of nights, and this is common over school holidays and long weekends. Confirm the minimum stay, the nightly rate for your dates and the total before you commit, because large-group pricing and cleaning fees vary widely.
+
+| Item | What to confirm |
+|---|---|
+| Minimum stay | Two nights (Starline) |
+| Price and date checked | Nightly rates are on the farm's booking page; confirm the total for your dates |
+| Extra-guest charges | Confirm with the farm; nightly rates are on its booking page |
+| Cleaning and booking fees | Confirm with the farm at booking |
+| Deposit and cancellation | Starline charges 20% if you cancel within 14 days of check-in, and 50% within 7 days |
+| Children and cots | Children are welcome; confirm cot or high-chair availability with the farm |
+| Pets | No pets (Starline) |
+
+Disclosure: some listings you reach from this site may be paid or affiliate placements. Where that applies it is marked on the listing, and no property is called a "best" choice without a stated, fair method for the ranking. Always check the host's own current terms before paying.
+
+## Frequently asked questions
+
+**Can one farm property comfortably sleep three generations?**
+Often yes, but it depends on the real bed configuration, not the headline sleeping number. Confirm how many are proper beds and match them to the people who most need them.
+
+**How do I know if a property suits grandparents who avoid stairs?**
+Ask the host to confirm a ground-floor bedroom and a ground-floor bathroom, and to describe the steps from the car to the door. Rely on specific features, not the word "accessible".
+
+**Are farm animals safe around young children?**
+Safety depends on fencing and supervision rules that differ by property. Ask which areas children may enter and whether animals are separated from guest spaces. At Starline, guests drive at no more than 10 km/h on the property and feed animals only with the feed the farm provides.
+
+**Is there a minimum stay on weekends?**
+Frequently, especially in holidays. Confirm the minimum nights and the total price for your dates before booking.
+
+## Next step
+
+Decide the group size and the beds, bathrooms and access you need, then confirm those specifics with each host before you book. The [Hunter Valley guide](/regions/nsw/hunter-valley) links to the farm stays above. These farms are not yet bookable on Visit My Farm, which is working to add bookable farm listings.</script>
+    <div class="body"></div>
+    <a class="totop" href="#top">Back to top</a>
+  </article>
+
+  <article class="page" id="vmf-058">
+    <div class="brief">
+      <span class="pill">VMF-058</span><span class="pill">Group stay</span><span class="pill alt">Trip planning</span>
+      <dl>
+        <dt>URL</dt><dd><code>/from/sydney/weekend-farm-escapes</code></dd>
+        <dt>Primary keyword</dt><dd class="kw">farm stays within 4 hours of sydney</dd>
+        <dt>Word target</dt><dd>1980</dd>
+        <dt>SEO title</dt><dd>Farm Weekends within About 3 to 4 Hours of Sydney</dd>
+        <dt>Meta</dt><dd>Plan a weekend at farm stays within about 4 hours of Sydney. Compare one-way drive times, capacity and facilities, and when to stay overnight.</dd>
+        <dt>Primary CTA</dt><dd>Find a farm to visit</dd>
+      </dl>
+    </div>
+    <script type="text/markdown"># Farm Weekends within About 3 to 4 Hours of Sydney: A Short-Break Planner
+
+> Editorial guide, checked 26 December 2026. The farm stays named below are real, independent businesses; our Hunter Valley guide links to each one's own website. They are not yet bookable on Visit My Farm. The Starline figures below are from the farm's own cottage pages (checked 26 December 2026); still confirm the exact cottage's capacity, bedrooms, bathrooms and access directly with the host before you book, because they vary by cottage.
+
+## Quick answer and group suitability
+
+Farm stays within about three to four hours of Sydney suit a weekend break, leaving time on the farm rather than most of it on the road. That three to four hour figure is an approximate one-way driving time and an outer ceiling for a short break, not a day-trip distance. For a weekend with a group, the aim is simple: a property that sleeps everyone, enough shared space and kitchen capacity, and a drive your group can manage without arriving frazzled. Browse by region any time from the [Sydney farm stays hub](/from/sydney).
+
+## Compare capacity, bedrooms, bathrooms and access
+
+Use the table below as a shortlisting tool. The Starline figures are from the farm's own pages; confirm each with the host, and treat the drive as approximate and one way from your actual departure point. Only shortlist a property once its route from Sydney sits within the approximate threshold.
+
+| Property | Region | One-way drive from Sydney | Sleeps (total) | Bedrooms | Bathrooms | Access notes |
+|---|---|---|---|---|---|---|
+| Starline Alpacas, Broke | Hunter Valley | about 2 hours | 2 to 8, by cottage | 1 to 3, by cottage | 1 to 3, by cottage | Robert's Cottage is wheelchair-accessible, with a wheelchair-friendly bathroom; others vary |
+
+Starline is a multi-cottage farm, so its figures above are a range across its cottages, from the farm's own pages, checked 26 December 2026. Drive times are approximate and one-way; confirm the route and Friday-evening conditions for your departure suburb, and move any property beyond the threshold to the overnight guidance below.
+
+## Detailed verified accommodation options
+
+The profile below is for Starline, from the farm's own pages and checked 26 December 2026; the surrounding guidance is general. Confirm the driving time for the suburb your group is leaving from, because times from different parts of Sydney can vary, and traffic on a Friday evening changes the picture again.
+
+### Option one: Starline Alpacas, Broke (Hunter Valley)
+
+An alpaca farm at Broke, north of Sydney, with farm-stay accommodation across several self-contained cottages plus a day-visit alpaca encounter. Its own page is linked from the [Hunter Valley guide](/regions/nsw/hunter-valley). The detail below is from the farm's own cottage pages, checked 26 December 2026; because the cottages differ, confirm the exact one with the farm.
+
+- One-way drive from Sydney: about 2 hours; confirm the route and Friday-evening conditions for your suburb
+- Group capacity: cottages sleep from two to eight; the largest (Waterview C and D, and Top Cottage) sleep up to eight across three bedrooms, while the smallest (the Stockyard Suite and Gardener's Cottage) sleep two. For a larger group, book more than one cottage, because the farm does not publish which cottages adjoin. Confirm the cottage and bed count for your group.
+- Bedrooms and bathrooms: one to three bedrooms per cottage, with one to three bathrooms; the Waterview and Mountain View cottages have an en-suite to every bedroom. Confirm whether a bedroom and bathroom sit on one level for your cottage.
+- Access: Robert's Cottage is wheelchair-accessible, with a wheelchair-friendly bathroom; the Stockyard Suite has three internal steps and Gardener's Cottage has seven steps. The other cottages do not publish step detail, so confirm the path from the car to the door for your cottage.
+- Cooking facilities: most cottages have a full kitchen (gas stove, microwave, fridge; some also have an oven) and a covered veranda barbecue; the Stockyard Suite has a kitchenette only. Confirm the kitchen for your cottage if catering for the whole group.
+
+### Other options
+
+The Hawkesbury (about 1 to 1.5 hours) and the Southern Highlands (about 1.5 hours) are closer than the Hunter Valley (about 2 to 2.5 hours), but the farms we have verified there are day visits rather than farm stays, so they suit a day trip more than a weekend. One further verified farm stay is the Summerhouse at Little Valley Farm near Laguna, an off-grid cottage that is adults-only (no children or infants), so it suits a couples' or friends' weekend rather than a family group. Confirm its layout, capacity, drive time, dates and rate on the farm's own page.
+
+When you weigh these options for a weekend, let the drive guide the plan. A property near the lower end of the range leaves a full day and a half on the farm; one near the four-hour ceiling means the first and last days are mostly travel, so it suits a longer stay. If a property your group loves sits beyond about four hours one way, do not treat it as a weekend option. Plan an extra night so the driving is spread across three or more days rather than crammed into two. For any property, confirm the kitchen can feed your full group at once, that there is enough indoor space for a wet day, and that the beds match the people in your group rather than just the headline number. Starline's cottages each publish their own bed layout and kitchen, so confirm the seating and fridge space for the cottage you choose.
+
+## Choose room layouts and shared facilities
+
+For a group weekend, the layout decides how relaxed the stay feels. A large shared living and dining area keeps everyone together for meals and evenings, while a second living space or a separate bunk room gives children or night owls somewhere of their own. Confirm the dining table and seating numbers against your full group, and ask whether there is enough crockery, cookware and fridge space to cater for everyone without a mid-weekend shop.
+
+Think about sleeping zones too. Groups travelling with small children usually want those bedrooms close together and near a bathroom, while couples or friends appreciate some distance between rooms. If anyone in the group prefers to avoid stairs, confirm a ground-floor bedroom and a nearby ground-floor bathroom rather than relying on a general description. Outdoors, check for a flat area near the house, shade and seating, and ask which parts of the farm guests may use and where animals are fenced. At Starline, guests drive at no more than 10 km/h because of children and animals on the property, and feed animals only with the feed the farm provides; confirm the cottage's seating and sleeping layout for your group.
+
+## Two-night itinerary with optional activities
+
+Treat this as a flexible template built around the drive. Everything listed is optional and depends on weather and on what the host actually offers.
+
+Day one: leave Sydney with the drive in mind. If your property is near the four-hour ceiling, set off in the morning so you arrive with daylight to settle in; if it is closer, a relaxed afternoon departure works. Keep the first evening simple with an unpacked dinner at the house.
+
+Day two: your full farm day. Join any host-run activity in the morning, such as a farm walk or animal feeding, then keep the afternoon loose: a longer walk, time at the house, or a short trip to a nearby town for those who want it. A shared evening meal anchors the day.
+
+Day three: a slow start, then pack and drive home before checkout, allowing the same one-way time for the return and a little extra for stops with children. At Starline the host-run activity is the alpaca encounter and hand-feeding; for nearby places, check each one's own current distance and opening days, and for any destination beyond the threshold plan an extra overnight rather than a long same-day return.
+
+## Minimum stays, costs, policies and booking
+
+Weekend stays commonly carry a minimum number of nights, and two-night minimums are typical on weekends and longer over holidays. Confirm the minimum stay, the nightly rate for your dates and the full total, including any fees, before you book.
+
+| Item | What to confirm |
+|---|---|
+| Minimum stay | Two nights (Starline) |
+| Price and date checked | Nightly rates are on the farm's booking page; confirm the total for your dates |
+| Extra-guest charges | Confirm with the farm at booking |
+| Cleaning and booking fees | Confirm with the farm at booking |
+| Deposit and cancellation | Starline charges 20% if you cancel within 14 days of check-in, and 50% within 7 days |
+| Check-in and check-out times | Starline check-in from 3pm, check-out by 10am |
+| Pets | No pets (Starline) |
+
+Disclosure: some listings reached from this site may be paid or affiliate placements. Where that applies it is marked on the listing, and no property is ranked "best" without a stated, fair method. Confirm the host's current terms before paying.
+
+## Frequently asked questions
+
+**What does "within about four hours of Sydney" actually mean?**
+It is an approximate one-way driving time and an outer ceiling for a weekend. Confirm the real time from your own suburb, since it varies across Sydney and with traffic.
+
+**Is a farm four hours away too far for a weekend?**
+It is workable but travel-heavy, because most of the first and last day is driving. If a property sits beyond about four hours one way, add a night and make it a longer break.
+
+**How long should we stay?**
+At least two nights suits most weekend trips, and properties near the four-hour ceiling can be more enjoyable with a third night. Check the minimum stay for your dates.
+
+**Can these farms take a larger group?**
+It depends on the property. Confirm the real bed configuration, the dining seating and the kitchen capacity against your full group before booking.
+
+## Next step
+
+Decide roughly how far you want to drive and how many you are, then confirm the route, capacity and facilities with each host before you book. The [Hunter Valley guide](/regions/nsw/hunter-valley) links to the farm stays above, and for a day trip instead see the [Hawkesbury](/regions/nsw/hawkesbury) and [Southern Highlands](/regions/nsw/southern-highlands) guides. These farms are not yet bookable on Visit My Farm, which is working to add bookable farm listings.</script>
+    <div class="body"></div>
+    <a class="totop" href="#top">Back to top</a>
+  </article>
+
+  <footer>
+    <p>Visit My Farm: Phase 1 content pack. Draft prose for review, not a live page. All placeholders must be filled from cited sources, every page verifier-checked, and the set approved before publishing to a live domain.</p>
+  </footer>
+
+</div>
+
+<script>
+  (function(){
+    marked.setOptions({ gfm:true, breaks:false, headerIds:false, mangle:false });
+    document.querySelectorAll('article.page').forEach(function(art){
+      var src = art.querySelector('script[type="text/markdown"]');
+      var out = art.querySelector('.body');
+      if(!src || !out) return;
+      var md = src.textContent;
+      out.innerHTML = marked.parse(md);
+      // Mark RESEARCH REQUIRED notes and bracketed placeholders
+      out.querySelectorAll('p,li,td,th,h3').forEach(function(el){
+        if(el.children.length) return; // only leaf text nodes to avoid double-wrapping
+        if(/\[[^\]]+\]/.test(el.innerHTML)){
+          el.innerHTML = el.innerHTML.replace(/\[(RESEARCH REQUIRED[^\]]*)\]/g,'<span class="rr">$1</span>')
+                                     .replace(/\[(?!RESEARCH)([^\]]+)\]/g,'<span class="rr">$1</span>');
+        }
+      });
+      // Neutralise internal site links so the page does not navigate away
+      out.querySelectorAll('a').forEach(function(a){
+        var href = a.getAttribute('href') || '';
+        if(href.charAt(0) === '/'){
+          var span = document.createElement('span');
+          span.className = 'ilink';
+          span.title = 'Planned site path: ' + href;
+          span.textContent = a.textContent;
+          a.replaceWith(span);
+        } else if(/^https?:/i.test(href)){
+          a.target = '_blank';
+          a.rel = 'noopener noreferrer';
+        }
+      });
+      // Word count
+      var words = (out.textContent.trim().match(/\S+/g) || []).length;
+      var wc = document.createElement('div');
+      wc.className = 'wordcount';
+      wc.textContent = 'Draft length: about ' + words + ' words.';
+      out.appendChild(wc);
+    });
+  })();
+</script>
+</body>
+</html>

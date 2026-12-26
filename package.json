@@ -1,0 +1,12 @@
+{
+  "name": "visitmyfarm-p1",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Visit My Farm Phase 1 content pack, static export for AWS Amplify Hosting (draft, noindex).",
+  "scripts": {
+    "build": "node build.js"
+  },
+  "dependencies": {
+    "marked": "^12.0.2"
+  }
+}
